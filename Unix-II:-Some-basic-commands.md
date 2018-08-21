@@ -1,4 +1,4 @@
-_Course: HT18 Unix with applications to next generation sequencing data (WS00025)_
+_Workshop: HT18 Unix with applications to next generation sequencing data (WS00025)_
 
 ***
 
