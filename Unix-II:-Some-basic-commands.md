@@ -8,7 +8,7 @@ _Course: HT18 Unix with applications to next generation sequencing data (WS00025
 First copy files used for exercises:
 
 ```
-cp /home/marcela/unix/day2.tar .
+cp /home/marcela/unix/files/day2.tar .
 ```
 extract the files in the archive
 
