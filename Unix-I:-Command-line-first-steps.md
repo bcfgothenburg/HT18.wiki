@@ -25,7 +25,7 @@ Try the ``man`` command with the ``ls`` command as input.
 
     man ls
 
->Q. Which flag would you use to colorize the ouput?
+>**Q. Which flag would you use to colorize the ouput?**
 
 To exit press ``q``.
 
@@ -35,7 +35,7 @@ There is a wide range of text editors. Those with an graphical user interface an
 
 A window will open with the editor. Here you can type as with any text editor such as Notepad for instance. Save what you have typed and close the window. 
 
->Q. What does the ``&`` mean?
+>**Q. What does the ``&`` mean?**
 
 ## Listing files and directories
 
@@ -43,7 +43,7 @@ When you first login, your current working directory is your home directory. Che
 
      ls
 
->Q. What is the difference between "ls" and "ls -a"?
+>**Q. What is the difference between "ls" and "ls -a"?**
 
 ## Making directories
 
@@ -52,7 +52,7 @@ Create a subdirectory in your home directory, type:
      mkdir unix
      ls
 
->Q. What are the permissions of the ``unix`` directory? Hint: use ``ls -l``
+>**Q. What are the permissions of the ``unix`` directory? Hint: use ``ls -l``**
 
 ## Changing to a different directory
 
@@ -100,7 +100,7 @@ Home directories can also be referred to by the tilde ~ character. It can be use
 
 will list the contents of your ``unix`` directory, no matter where you currently are in the file system.
 
->Q. What do you think the following command will list?
+>**Q. What do you think the following command will list?**
 
      ls ~
      ls ~/..
@@ -180,7 +180,7 @@ It is common that we just want to see the first lines of a file. The ``head`` co
 
      head science.txt
 
->Q. How would you display the first 20 lines? Remember to use the ``man`` command to learn more about ``head``
+>**Q. How would you display the first 20 lines? Remember to use the ``man`` command to learn more about ``head``**
 
 To have a look at the last lines, you can use the ``tail`` command. Have a try:
 
@@ -198,13 +198,13 @@ As you can see, ``grep`` has printed out each line containing the word ``science
 
 Remember that ``grep`` command is case sensitive; it distinguishes between Science and science.
 
->Q. How many instances of ``science`` and  ``Science`` do you find in the file? Remember to use the ``man`` command if you don't remember the flags that can be used with ``grep``
+>**Q. How many instances of ``science`` and  ``Science`` do you find in the file? Remember to use the ``man`` command if you don't remember the flags that can be used with ``grep``**
 
 Run the following command
 
      grep -ivc science science.txt
 
->Q. What is this command doing?
+>**Q. What is this command doing?**
 
 ## File permissions
 
@@ -212,11 +212,11 @@ Let's check how the permissions are set in ``/etc/passwd``
 
      ls -l /etc/passwd
 
->Q. Who has access to read the file? Who can modify the file?
+>**Q. Who has access to read the file? Who can modify the file?**
 
 Check ``/usr/bin/python``
 
->Q. Is everyone allowed to run the program?
+>**Q. Is everyone allowed to run the program?**
 
 Using the command ``touch`` create an empty file called ``test.sh``. Then type the following:
 
