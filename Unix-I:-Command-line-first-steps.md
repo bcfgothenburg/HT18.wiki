@@ -1,5 +1,6 @@
 _Workshop: HT18 Unix with applications to next generation sequencing data (WS00025)_
 
+Most of these exercises are based on: [Unix Tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/unix0.html) and [Learn Unix with applications to NGS data](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Learn-Unix-with-applications-to-NGS-data)
 ***
 ## Connect to the server
 
@@ -28,9 +29,17 @@ Try the ``man`` command with the ``ls`` command as input.
 
 To exit press ``q``.
 
+There is a wide range of text editors. Those with an graphical user interface and those with a command line interface. Here we will try ``gedit`` for it's simplicity, type:
+
+     gedit &
+
+A window will open with the editor. Here you can type as with any text editor such as Notepad for instance. Save what you have typed and close the window. 
+
+>Q. What does the ``&`` mean?
+
 ## Listing files and directories
 
-When you first login, your current working directory is your home directory. Check which files you have by typing:
+When you first login, your current working directory is your home directory. Check which files you have, you should see the file you just saved. Type:
 
      ls
 
@@ -79,9 +88,9 @@ Now type
 
 You will get a message like this -
 
-     backups: No such file or directory
+     ls: cannot access backups: No such file or directory
 
-The reason is, backups is not in your current working directory. To use a command on a file (or directory) not in the current working directory (the directory you are currently in), you must either ``cd`` to the correct directory, or specify its full pathname. To list the contents of your backups directory, you must type
+The reason is, ``backups`` is not in your current working directory. To use a command on a file (or directory) not in the current working directory (the directory you are currently in), you must either ``cd`` to the correct directory, or specify its full pathname. To list the contents of your ``backups`` directory, you must type
 
      ls unix/backups 
 
@@ -104,14 +113,15 @@ Let's copy a file to your ``unix`` directory. First, ``cd`` to your ``unix`` dir
 
      cd ~/unix
 
-Then at the UNIX prompt, type,
+Then at the UNIX prompt, type:
 
      cp /home/marcela/unix/science.txt .
+     ls
 
-Note: Don't forget the dot . at the end. Remember, in UNIX, the dot means the current directory.
-The above command means copy the file science.txt to the current directory, keeping the name the same. 
+Note: Don't forget the dot at the end. Remember, in UNIX, the dot means the current directory.
+The above command means copy the file ``science.txt`` to the current directory, keeping the name the same. 
 
-Now create a backup of your ``science.txt`` file by copying it to a file called ``science.bak``
+Now create a backup of your ``science.txt`` file by copying it to a file called ``science.bak`` and check it is there by using ``ls``
 
 ## Moving files
 
@@ -164,7 +174,7 @@ Try out the ``less`` command:
 
      less science.txt
 
-Press the ``[space-bar]`` if you want to see another page, and type ``[q]`` if you want to quit reading. As you can see, less is used in preference to cat for long files.
+Press the ``[space-bar]`` if you want to see another page, and type ``[q]`` if you want to quit reading. As you can see, ``less`` is used in preference to ``cat`` for long files.
 
 It is common that we just want to see the first lines of a file. The ``head`` command helps us with this:
 
@@ -196,6 +206,29 @@ Run the following command
 
 >Q. What is this command doing?
 
+## File permissions
+
+Let's check how the permissions are set in ``/etc/passwd``
+
+     ls -l /etc/passwd
+
+>Q. Who has access to read the file? Who can modify the file?
+
+Check ``/usr/bin/python``
+
+>Q. Is everyone allowed to run the program?
+
+Using the command ``touch`` create an empty file called ``test.sh``. Then type the following:
+
+     ./test.sh
+
+This command is calling our file to be executed. Note that using ``./`` we are pointing to the file in this directory. You should get a ``Permission denied`` error. If you check the permissions of ``test.sh`` you'll see that nobody can execute the file. Let's make it executable and run it:
+
+     chmod +x test.sh
+     ./test.sh  
+
+Now you should not get any error!. Nothing is happening though, since our file is empty.
+
 
 ***
-### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/VT18/wiki/Unix-II:-Some-basic-commands) 
+### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/HT18/wiki/Unix-II:-Some-basic-commands) 
