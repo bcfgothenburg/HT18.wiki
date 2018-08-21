@@ -4,7 +4,7 @@
 
 Some exercises for the course:
 
-  * [Connecting to the server](https://github.com/bcfgothenburg/HT18/wiki/Unix-I:-Connecting-to-the-server) 
+  * [Command line first steps](https://github.com/bcfgothenburg/HT18/wiki/Unix-I:-Command-line-first-steps) 
   * [Some basic commands](https://github.com/bcfgothenburg/HT18/wiki/Unix-II:-Some-basic-commands) 
   * [Warm up exercises](https://github.com/bcfgothenburg/HT18/wiki/Unix-III:-Warm-up-exercises) 
   * [NGS data quality](https://github.com/bcfgothenburg/HT18/wiki/Unix-IV:-NGS-data-quality) 
