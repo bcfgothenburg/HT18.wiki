@@ -25,7 +25,7 @@ Try the ``man`` command with the ``ls`` command as input.
 
     man ls
 
->**Q. Which flag would you use to colorize the ouput?**
+>**Q. Which flag would you use to colorize the output?**
 
 To exit press ``q``.
 
