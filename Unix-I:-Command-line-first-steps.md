@@ -115,7 +115,7 @@ Let's copy a file to your ``unix`` directory. First, ``cd`` to your ``unix`` dir
 
 Then at the UNIX prompt, type:
 
-     cp /home/marcela/unix/science.txt .
+     cp /home/marcela/unix/files/science.txt .
      ls
 
 Note: Don't forget the dot at the end. Remember, in UNIX, the dot means the current directory.
