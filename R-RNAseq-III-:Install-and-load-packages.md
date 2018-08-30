@@ -1,0 +1,12 @@
+There are many software packages for differential expression analysis of RNA-seq data. Several tools, such as DESeq2 and edgeR, start from read counts per gene and use the discrete nature of the data to do statistical tests appropriate for this kind of data.
+
+Here you will use ``DESeq2``, an R package that estimates variance-mean dependence in count data from high-throughput sequencing assays and tests for differential expression based on a model using the negative binomial distribution.
+
+1. Load the following packages: ``DESeq2``, ``pheatmap`` and ``RColorBrewer``, using the function ``library()``
+
+2. If you don't have them go ahead and install them. Some can be installed from the CRAN repository via your R console and others using Bioconductor, so just google a little and find out how to install them.
+
+
+***
+### Next: [R RNAseq IV: Read data](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-IV:-Read-data)
+### Previous: [R RNAseq II: RNAseq pre-processing](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-II:-RNAseq-pre-processing)
