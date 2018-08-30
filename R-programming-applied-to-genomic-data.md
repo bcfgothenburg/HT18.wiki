@@ -8,7 +8,7 @@ Some exercises for the course:
   * [Visualization](https://github.com/bcfgothenburg/HT18/wiki/Visualization) 
   * [Introduction to statistics](https://github.com/bcfgothenburg/HT18/wiki/Introduction-to-statistics) 
   * [Expression analysis Microarrays](https://github.com/bcfgothenburg/HT18/wiki/Expression-analysis-microarray) 
-  * [Expression analysis RNAseq](https://github.com/bcfgothenburg/HT18/wiki/Expression-analysis-rnaseq) 
+  * [Expression analysis RNAseq](https://github.com/bcfgothenburg/HT18/wiki/Expression-analysis-RNAseq) 
   * [Methylation analysis](https://github.com/bcfgothenburg/HT18/wiki/Methylation-analysis) 
 
 
