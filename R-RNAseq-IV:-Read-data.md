@@ -19,5 +19,5 @@ And read in the data
 
 
 ***
-### Next: [R RNAseq V: Data analysis](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-V:-Data-analysis)
+### Next: [R RNAseq V: QC control](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-V:-QC-control)
 ### Previous: [R RNAseq III: Install and load packages](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-III-:Install-and-load-packages)
