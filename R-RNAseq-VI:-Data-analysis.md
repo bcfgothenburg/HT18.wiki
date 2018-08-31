@@ -40,4 +40,4 @@ Now let's remove those genes.
 
 ***
 ### Next: [R RNAseq VII: Results](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-VII:-Results) 
-### Previous: [R RNAseq VI: Data analysis](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-VI:-Data-analysis) 
+### Previous: [R RNAseq V: QC Control](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-V:-QC-control) 
