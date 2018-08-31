@@ -2,7 +2,6 @@ This practical will introduce you to the post-processing of RNAseq data. We will
 
 As part of the examination you need to hand in a short report from this lab (2 pages max). Write a short summary of the different steps needed to generate a list of statistically significant genes starting from the count table (input data). Add some general conclusions and don't forget to include some plots!.
 
-The report could be written in Word or a similar program and should contain plots and replies to the questions. You don't need to include your code.
 
 When you are done, hand it in as you have been instructed earlier.
 
