@@ -1,17 +1,17 @@
 
 We can now explore our data a little bit more. We can focus on genes that are significant according to some criteria: false discovery rate (FDR) or log fold change. For example, we can filter the results so that 1% are expected to be false positives (genes with no actual difference in expression).
 
-1. Use the which() function to identify genes that meets with the following: padj < 0.01. Store the result as an object.
+1. Use the ``which()`` function to identify genes that meets with the following: padj < 0.01. Store the result as an object
 
-2. Use this object as index to display the selected genes. Store the results in an object named _"res_sig"_.
+2. Use this object as index to display the selected genes. Store the results in an object named _``res_sig``_
 
 >Q. How many significant genes do you have?
 
 Let's sort our data
 
-3. Sort your significant genes based on their fold change using the order() function. Store the results as an object
+3. Sort your significant genes based on their fold change using the ``order()`` function. Store the results as an object
 
-4. Use this object as index to display the ordered genes. Store the results in an object named _"res_sig_sorted"_
+4. Use this object as index to display the ordered genes. Store the results in an object named _``res_sig_sorted``_
 
 >Q. What are the most upregulated and downregulated genes?
 
