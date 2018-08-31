@@ -17,5 +17,5 @@ You could now save your annotated data!
 
 ***
 ### Home: [Expression analysis RNAseq](https://github.com/bcfgothenburg/HT18/wiki/Expression-analysis-RNAseq)
-### Next: [R RNAseq VII: Results](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-VII:-Results) 
+### Previous: [R RNAseq VII: Results](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-VII:-Results) 
 
