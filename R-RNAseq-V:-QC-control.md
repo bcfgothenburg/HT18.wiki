@@ -4,13 +4,14 @@ Now that we have the data in place, as a quality control step, we need to assess
 
 There are two main data transformation functions within DESeq, one is the ``rlog`` (which tranforms the count data to the log2 scale) and the other is ``vst`` (which calculates the variance stabilizing transformation from the fitted dispersion-mean relation). 
 
-1. Let's use the ``rlogTransformation()`` on the _*dds*_ object and store it in an object called _*rld*_. Feel free to use ``varianceStabilizingTransformation()`` as well, just keep track of it by naming the resulting object as _*vsd*_.
+1. Let's use the ``rlogTransformation()`` on the _``dds``_ object and store it in an object called _``rld``_. Feel free to use ``varianceStabilizingTransformation()`` as well, just keep track of it by naming the resulting object as _``vsd``_
 
 2. Explore your transformed data 
 
-3. Use the plotPCA() function on the transformed object
+3. Use the ``plotPCA()`` function on the transformed object
 
 >Q. What can you conclude from the graph?
+
 >Q. How many genes are used to produce this graph?
 
 
@@ -18,7 +19,7 @@ There are two main data transformation functions within DESeq, one is the ``rlog
 
 Here we will evaluate how similar or different the samples are based on the overall difference on gene expression.
 
-1. Calculate the euclidean distance of the transformed data using the ``dist()`` function. Remember that you would need to transpose the data since we want to calculate the distance between samples rather than among genes. So we need the samples as rows rather than columns. 
+1. Calculate the euclidean distance of the transformed data using the ``dist()`` function. Remember that you would need to transpose the data since we want to calculate the distance between samples rather than among genes. So we need the samples as rows rather than columns
 
 2. Use ``pheatmap()`` to plot your distance matrix
 
@@ -33,7 +34,7 @@ annotation_col<-data.frame(
      Group=condition
 )
 ```
-4. Set the rownames of the _``annotation_col`` to the sample names
+4. Set the rownames of the _``annotation_col``_ object to the sample names
 
 5. And then we define the colors we want to use depending on the condition
 
@@ -44,12 +45,12 @@ annotation_colors <- list(
 
 ```
 
-6. Now plot again your distance matrix, but now add the annotation_col and annotation_colors arguments
+6. Now plot again your distance matrix, but now add the ``annotation_col`` and ``annotation_colors`` arguments
 
 
 _OPTIONAL_
 
-If you would have more metadata that you would like to add as annotation to your graph, you can just add the annotation and the corresponding colors using these commands. Let's assume you have the sex of the samples:
+If you had more metadata that you would like to add as annotation to your graph, you can just add the annotation and the corresponding colors using these commands. Let's assume you have the sex of the samples:
 
 ```
 Sample  Sex
