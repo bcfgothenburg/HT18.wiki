@@ -6,3 +6,5 @@
 * [Heat Maps](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VI:-Heat-Maps) 
 * [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VII:-PCA) 
 
+***
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
