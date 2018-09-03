@@ -3,8 +3,7 @@
 
 Workshop Material
 
-  * [Tutorial file](HT18/Excel 101 Workshop.xlsx) 
-  
+  * [Tutorial file](https://github.com/bcfgothenburg/HT18/HT18/Excel_101_Workshop.xlsx) 
 
 Usefull links
 
