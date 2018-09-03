@@ -1,7 +1,7 @@
 ### Excel 101: Crash curse
 <hr>
 
-Workshop Material
+## Workshop Material
 
   * [Tutorial file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop.xlsx?raw=true) 
 
