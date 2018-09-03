@@ -37,6 +37,8 @@
 
    b. Now change the `pch=c(1,1)` argument to be `lty=c(1,1)` and run the legend function again. What is the difference?
 
+7. Save your plot into a file using the _Export_-button.
+
 ***
 ### Next: [More advanced settings for plot](https://github.com/bcfgothenburg/HT18/wiki/Visualization-III:-More-advanced-settings-for-plot)  
 ### Previous: [Simple Plots](https://github.com/bcfgothenburg/HT18/wiki/Visualization-I:-Simple-Plots)  
