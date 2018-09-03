@@ -20,6 +20,8 @@ It is possible to run programs with graphical interfaces on the server, if you u
 
     xclock
 
+Close clock. At the prompt type ``Ctrl + C`` to terminate the ``clock`` program. 
+
 ## Manual pages
 Try the ``man`` command with the ``ls`` command as input. 
 
@@ -214,7 +216,7 @@ Let's check how the permissions are set in ``/etc/passwd``
 
 >**Q. Who has access to read the file? Who can modify the file?**
 
-Check ``/usr/bin/python``
+Check the permissions of ``/usr/bin/python``
 
 >**Q. Is everyone allowed to run the program?**
 
