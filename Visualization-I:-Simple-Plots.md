@@ -45,11 +45,11 @@ A barplot is a staples diagram that shows the number of something for different 
 
 10. Using arguments you can modify the plot to make it look better:
  
-   a. Use the argument `col=c("red","blue")`.
+      a. Use the argument `col=c("red","blue")`.
    
-   b. Add the argument `names.arg=c("Setosa","Versicolor","Virginica")`. What happened?
+      b. Add the argument `names.arg=c("Setosa","Versicolor","Virginica")`. What happened?
 
-   c. Add the argument `space=0`. What happened?
+      c. Add the argument `space=0`. What happened?
 
 
 ## Boxplots
@@ -61,13 +61,13 @@ A boxplot can be used to compare summary statistics between a number of groups. 
 
 13. Depending on what you want to show you might want to use different colors on all or groups of boxes. R has some color pallets that we can use. They consist of colors that looks good together. 
 
-   a. Change the `col` argument to be `col=rainbow(4)`. 
+      a. Change the `col` argument to be `col=rainbow(4)`. 
 
-   b. Now change the `col` argument to be `col=rainbow(2)`. Now you only get two colors that are repeated.
+      b. Now change the `col` argument to be `col=rainbow(2)`. Now you only get two colors that are repeated.
 
-   c. Try out another palette. You can use for example heat.colors, terrain.colors, topo.colors, or cm.colors. 
+      c. Try out another palette. You can use for example heat.colors, terrain.colors, topo.colors, or cm.colors. 
 
-   d. The different palettes are actually functions and we can add arguments to them. The argument `s` can be added to the rainbow palette and controls the saturation of the color. Change the `col` argument to be `col = rainbow(4, s=0.5)`
+      d. The different palettes are actually functions and we can add arguments to them. The argument `s` can be added to the rainbow palette and controls the saturation of the color. Change the `col` argument to be `col = rainbow(4, s=0.5)`
 
 ***
 ### Next: [Simple settings for plots](https://github.com/bcfgothenburg/HT18/wiki/Visualization-II:-Simple-settings-for-plots)  
