@@ -27,11 +27,11 @@
 ## Barplots
 A barplot is a staples diagram that shows the number of something for different grouping. We will create a barplot that shows how many flowers in each species of Iris that have a Sepal length larger than the overall mean of Sepal Length.
 
-1. First we need to know the mean of Sepal Length. Use the function `mean()` and give it the Sepal Length column from the Iris data frame as only argument. Save the mean into a variable called _m_.
+6. First we need to know the mean of Sepal Length. Use the function `mean()` and give it the Sepal Length column from the Iris data frame as only argument. Save the mean into a variable called _m_.
 
    ```m <- mean(...)```
 
-2. Now we will create a vector which has one value per flower. This value should be `TRUE` if the corresponding flower has a Sepal Length larger than the mean and `FALSE` if it is smaller than (or equal to) the mean. 
+7. Now we will create a vector which has one value per flower. This value should be `TRUE` if the corresponding flower has a Sepal Length larger than the mean and `FALSE` if it is smaller than (or equal to) the mean. 
 
    Use the Sepal Length vector from Iris, the logical operator `>` and your mean variable _m_ to create a vector that shows if the length is larger than the mean for each flower. Save this vector in the variable _large_: 
 
@@ -39,11 +39,11 @@ A barplot is a staples diagram that shows the number of something for different 
 
    a. Look at your variable _large_. What did you get? What do the TRUE/FALSE values tell you?
 
-3. Next step is to calculate how many flowers of each species that are larger than the mean. We can do this using the function `table()`. Give the `table()` function your _large_ variable as argument and see what you get. Save this into a variable that you call _counts_.
+8. Next step is to calculate how many flowers of each species that are larger than the mean. We can do this using the function `table()`. Give the `table()` function your _large_ variable as argument and see what you get. Save this into a variable that you call _counts_.
 
-4. Finally we have what we need to do the barplot. Use your _counts_ variable as argument to the `barplot()` function to create a barplot.
+9. Finally we have what we need to do the barplot. Use your _counts_ variable as argument to the `barplot()` function to create a barplot.
 
-5. Using arguments you can modify the plot to make it look better:
+10. Using arguments you can modify the plot to make it look better:
  
    a. Use the argument `col=c("red","blue")`.
    
@@ -55,11 +55,11 @@ A barplot is a staples diagram that shows the number of something for different 
 ## Boxplots
 A boxplot can be used to compare summary statistics between a number of groups. The `boxplot()` function shows the mean, upper and lower 25% and the "extremes" (usually the min and max values unless there are outliers). The `boxplot()` function takes a data frame as input. 
 
-1. Create a boxplot to compare the numeric columns in Iris. That is, give a data frame with the first four columns from Iris as input to `boxplot()`. 
+11. Create a boxplot to compare the numeric columns in Iris. That is, give a data frame with the first four columns from Iris as input to `boxplot()`. 
 
-2. We can use colors to get a more interesting plot. Add the argument `col="blue"` to your boxplot command.
+12. We can use colors to get a more interesting plot. Add the argument `col="blue"` to your boxplot command.
 
-3. Depending on what you want to show you might want to use different colors on all or groups of boxes. R has some color pallets that we can use. They consist of colors that looks good together. 
+13. Depending on what you want to show you might want to use different colors on all or groups of boxes. R has some color pallets that we can use. They consist of colors that looks good together. 
 
    a. Change the `col` argument to be `col=rainbow(4)`. 
 
