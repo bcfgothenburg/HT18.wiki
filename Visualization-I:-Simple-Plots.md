@@ -70,3 +70,6 @@ A boxplot can be used to compare summary statistics between a number of groups. 
    d. The different palettes are actually functions and we can add arguments to them. The argument `s` can be added to the rainbow palette and controls the saturation of the color. Change the `col` argument to be `col = rainbow(4, s=0.5)`
 
 
+### Next: [Simple settings for plots](https://github.com/bcfgothenburg/HT18/wiki/Visualization-II:-Simple-settings-for-plots)  
+
+
