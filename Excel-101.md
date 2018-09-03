@@ -3,7 +3,7 @@
 
 Workshop Material
 
-  * [Tutorial file](https://https://www.wikihow.com/Use-Excel) 
+  * [Tutorial file](HT18/Excel 101 Workshop.xlsx) 
   
 
 Usefull links
