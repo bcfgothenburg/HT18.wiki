@@ -1,9 +1,11 @@
 ## Scatterplots
 1. During this exercise we will work with the data set _iris_. This is a data frame that is already installed and loaded into R. Spend a few minutes to get familiar with the _iris_ data set using the `help()` function and the `head()` function
 
-   ```help(iris)```
+   ```
+   help(iris)
 
-   ```head(iris)```
+   head(iris)
+   ```
 
 
 2. The _iris_ data set has five columns, four of them with measures of sepal and petal length and width. Use the `plot()` function with only the column _Sepal.Length_ as input. Remember that you can use the _$_ sign to pick out a column from a data frame. 
@@ -29,13 +31,17 @@ A barplot is a staples diagram that shows the number of something for different 
 
 6. First we need to know the mean of Sepal Length. Use the function `mean()` and give it the Sepal Length column from the Iris data frame as only argument. Save the mean into a variable called _m_.
 
-   ```m <- mean(...)```
+   ```
+   m <- mean(...)
+   ```
 
 7. Now we will create a vector which has one value per flower. This value should be `TRUE` if the corresponding flower has a Sepal Length larger than the mean and `FALSE` if it is smaller than (or equal to) the mean. 
 
    Use the Sepal Length vector from Iris, the logical operator `>` and your mean variable _m_ to create a vector that shows if the length is larger than the mean for each flower. Save this vector in the variable _large_: 
 
-   ```large <- ... > ...```
+   ```
+   large <- ... > ...
+   ```
 
    a. Look at your variable _large_. What did you get? What do the TRUE/FALSE values tell you?
 
