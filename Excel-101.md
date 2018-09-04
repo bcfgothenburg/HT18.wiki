@@ -7,7 +7,7 @@
 
 ## Links
 
-  * [How to use Excel](https://https://www.wikihow.com/Use-Excel) 
+  * [How to use Excel](https://www.wikihow.com/Use-Excel) 
   * [Office Quick Start](https://support.office.com/en-us/article/create-a-worksheet-in-excel-94b00f50-5896-479c-b0c5-ff74603b35a3?ui=en-US&rs=en-US&ad=US)
   * [Conditional Formating](https://support.office.com/en-us/article/conditional-formatting-6b6f7c2a-5d62-45a1-8f67-584a76776d67)
   * [Filter data](https://support.office.com/en-us/article/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e)
