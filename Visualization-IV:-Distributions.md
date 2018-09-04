@@ -24,10 +24,12 @@ Instead of looking at histograms we can calculate the density function for a vec
 
 3. The density is calculated using the function `density()`. Calculate this for all four numeric vectors in the Iris data frame and store them into th variables SW for Sepal Width, SL for Sepal Length, PW for Petal Width and PL for Petal Length:
 
-   ```SW <- density(iris$Sepal.Width)```
-   ```SL <- ...```
-   ```PW <- ...```
-   ```PL <- ...```
+   ```
+   SW <- density(iris$Sepal.Width)
+   SL <- ...
+   PW <- ...
+   PL <- ...   
+   ```
 
 4. If you haven't closed the window after you did the histograms, do that using `dev.off()`. Then plot the density function _SW_ using the `plot` function. Also add the arguments 
 
@@ -44,7 +46,9 @@ Instead of looking at histograms we can calculate the density function for a vec
 
       a. Add the following code to your script and run it:
 
-      ```palette(terrain.colors(4, alpha=0.7))```
+      ```
+      palette(terrain.colors(4, alpha=0.7))
+      ```
 
       b. Based on the description above, try to understand what happened when you ran the code from _a_.
 
@@ -53,15 +57,17 @@ Instead of looking at histograms we can calculate the density function for a vec
 
       a. Use the `polygon()` function together with each of the density functions and a different color per density to fill the plot with colors: 
  
-     ```polygon(SW, col=1)```
-
-      ```polygon(..., col=2)```
-
-      ```...```
+     ```
+      polygon(SW, col=1)
+      polygon(..., col=2)
+      ...
+      ```
 
 8. Add a legend to the plot (you might need to change the order of the colors, depending on how you defined them):
 
-      ``` legend("topright", legend=c("Sepal Width","Sepal Length","Petal Width","Petal Length"), col=c(1,2,3,4), pch=20)```
+      ``` 
+      legend("topright", legend=c(...), col=c(...), pch=20)
+      ```
 
 
 ***
