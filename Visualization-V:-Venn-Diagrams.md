@@ -24,8 +24,6 @@ With genetic data the venn diagrams are for example useful for showing how genes
 
 
 
-
-
 ***
 ### Next: [Heat Maps](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VI:-Heat-Maps)  
 ### Previous: [Distributions](https://github.com/bcfgothenburg/HT18/wiki/Visualization-IV:-Distributions)  
