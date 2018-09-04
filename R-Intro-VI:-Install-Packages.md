@@ -10,7 +10,7 @@
     will do the job.
 *	We will not use the `limma` package until next week, but you can use the `help()` function or `?` to read an introduction about the package. 
 
-***
+
 ***
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
 ### Previous: [Plotting](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-V:-Plotting) 
