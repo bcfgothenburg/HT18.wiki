@@ -1,14 +1,12 @@
-*	In the following lectures different packages from Bioconductor will be used. Usually packages are installed with the function `install.packages()`, but not packages from Bioconductor. The easiest way to install a Bioconductor package is to google "_install bioconductor_" and follow the instructions. Try installing the package `limma`.
-*	To use the `limma` package you need to load it with the `library()` function. Both 
+In the following lectures different packages from Bioconductor and CRAN will be used. Packages from CRAN are installed using the function `install.packages()`, but not packages from Bioconductor. The easiest way to install a Bioconductor package is to google "_install bioconductor_" followed by the name of the package and follow the instructions. 
 
-    ```library(limma)``` 
+1. Try installing the package `limma`.
 
-    and 
+2. To use the `limma` package you need to load it with the `library()` function. Both `library(limma)` and `library("limma")` will do the job. 
 
-    ```library("limma")```
+   a. Load the _limma_ package to check that your installation was correct. (If it wasn't, you will get an error when you try to load it)
 
-    will do the job.
-*	We will not use the `limma` package until next week, but you can use the `help()` function or `?` to read an introduction about the package. 
+3. Use the `help()` function or `?` to read an introduction about the package. 
 
 
 ***
