@@ -23,8 +23,9 @@
 5. You can also add a header to the plot using the _main_ argument. Copy the plot code from above and add the argument _main_ to give your plot the header: "Scatter plot of Iris data"
 
 
-   **Your plot should now look like this**
-  **Image: scatterplotIris.png**
+   Your plot should now look like this
+
+![Scatter plot](https://github.com/bcfgothenburg/HT18/blob/master/scatterplotIris.png)
 
 ## Barplots
 A barplot is a staples diagram that shows the number of something for different grouping. We will create a barplot that shows how many flowers in each species of Iris that have a Sepal length larger than the overall mean of Sepal Length.
