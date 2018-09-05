@@ -46,7 +46,13 @@ A barplot is a staples diagram that shows the number of something for different 
 
    b. Look at your variable _large_. What did you get? What do the TRUE/FALSE values tell you?
 
-8. Next step is to calculate how many flowers of each species that are larger than the mean. We can do this using the function `table()`. Give the `table()` function your _large_ variable as argument and see what you get. Save this into a variable that you call _counts_.
+8. Next step is to calculate how many flowers of each species that are larger than the mean. We can do this using the function `table()`. 
+
+   a. Give the `table()` function your _large_ variable as first argument and `iris$Species` as second argument. What do you get? Save this into a variable that you call _counts_.
+
+   ```
+   counts <- table( ... )
+   ```
 
 9. Finally we have what we need to do the barplot. Use your _counts_ variable as argument to the `barplot()` function to create a barplot.
 
