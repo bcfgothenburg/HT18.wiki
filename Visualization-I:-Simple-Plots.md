@@ -37,13 +37,13 @@ A barplot is a staples diagram that shows the number of something for different 
 
 7. Now we will create a vector which has one value per flower. This value should be `TRUE` if the corresponding flower has a Sepal Length larger than the mean and `FALSE` if it is smaller than (or equal to) the mean. 
 
-   Use the Sepal Length vector from Iris, the logical operator `>` and your mean variable _m_ to create a vector that shows if the length is larger than the mean for each flower. Save this vector in the variable _large_: 
+   a. Use the Sepal Length vector from Iris, the logical operator `>` and your mean variable _m_ to create a vector that shows if the length is larger than the mean for each flower. Save this vector in the variable _large_: 
 
    ```
    large <- ... > ...
    ```
 
-   a. Look at your variable _large_. What did you get? What do the TRUE/FALSE values tell you?
+   b. Look at your variable _large_. What did you get? What do the TRUE/FALSE values tell you?
 
 8. Next step is to calculate how many flowers of each species that are larger than the mean. We can do this using the function `table()`. Give the `table()` function your _large_ variable as argument and see what you get. Save this into a variable that you call _counts_.
 
@@ -67,13 +67,15 @@ A boxplot can be used to compare summary statistics between a number of groups. 
 
 13. Depending on what you want to show you might want to use different colors on all or groups of boxes. R has some color pallets that we can use. They consist of colors that looks good together. 
 
-      a. Change the `col` argument to be `col=rainbow(4)`. 
+      a. Change the `col` argument to be `col=rainbow(4)`.
 
       b. Now change the `col` argument to be `col=rainbow(2)`. Now you only get two colors that are repeated.
 
-      c. Try out another palette. You can use for example heat.colors, terrain.colors, topo.colors, or cm.colors. 
+      c. Try out another palette. You can use for example heat.colors, terrain.colors, topo.colors, or cm.colors.
 
-      d. The different palettes are actually functions and we can add arguments to them. The argument `s` can be added to the rainbow palette and controls the saturation of the color. Change the `col` argument to be `col = rainbow(4, s=0.5)`
+      d. The different palettes are actually functions and we can add arguments to them. The argument `s` can be added to the rainbow palette and controls the saturation of the color. Change the `col` argument to be `col = rainbow(4, s=0.5)`.
+
+
 
 ***
 ### Next: [Simple settings for plots](https://github.com/bcfgothenburg/HT18/wiki/Visualization-II:-Simple-settings-for-plots)  
