@@ -43,5 +43,6 @@ Doing a PCA is actually very simple. The difficult part is to understand what yo
 
 
 ***
-### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
+### Next: [If you have time](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VII:-If-you-have-time) 
 ### Previous: [Heat Maps](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VI:-Heat-Maps) 
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
