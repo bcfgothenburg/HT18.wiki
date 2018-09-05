@@ -34,3 +34,4 @@
 ***
 ### Next: [Reading and writing text files](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-IV:-Reading-and-writing-text-files)   
 ### Previous: [Working with scripts](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-II:-Working-with-scripts) 
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
