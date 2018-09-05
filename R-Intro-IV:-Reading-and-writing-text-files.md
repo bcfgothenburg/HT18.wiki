@@ -12,3 +12,4 @@ When you work with your own data you usually have it stored in a file. When you 
 ***
 ### Next: [Plotting](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-V:-Plotting)  
 ### Previous: [Data Frames](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-III:-Data-Frames) 
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
