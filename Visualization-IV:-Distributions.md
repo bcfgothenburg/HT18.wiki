@@ -35,7 +35,7 @@ Instead of looking at histograms we can calculate the density function for a vec
 
       a. `type = "l"` to plot the density as a line, 
 
-      b. `xlim = c(0,1)` to be able to fit in also the other density functions, 
+      b. `xlim = c(0,10)` to be able to fit in also the other density functions, 
 
       c. `xlab=""` to not get a label under the x-axis.
 
