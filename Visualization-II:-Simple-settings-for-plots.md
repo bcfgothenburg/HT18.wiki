@@ -45,6 +45,6 @@
 7. Save your plot into a file using the _Export_-button.
 
 ***
-### Next: [Distributions](https://github.com/bcfgothenburg/HT18/wiki/Visualization-IV:-Distributions)  
+### Next: [Distributions](https://github.com/bcfgothenburg/HT18/wiki/Visualization-III:-Distributions)  
 ### Previous: [Simple Plots](https://github.com/bcfgothenburg/HT18/wiki/Visualization-I:-Simple-Plots)  
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
