@@ -11,3 +11,4 @@ We will use the `plot()` function to take a closer look at the original _Orange_
 ***
 ### Next: [Install Packages](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-VI:-Install-Packages)  
 ### Previous: [Reading and writing text files](https://github.com/bcfgothenburg/HT18/wiki/R-Intro-IV:-Reading-and-writing-text-files)
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
