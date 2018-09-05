@@ -82,4 +82,4 @@ To get a nice and clear plot for a publication it might be necessary to adjust t
 
 ***
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
-### Previous: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VII:-PCA) 
+### Previous: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VI:-PCA) 
