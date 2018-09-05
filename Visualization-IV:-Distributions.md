@@ -41,7 +41,7 @@ Instead of looking at histograms we can calculate the density function for a vec
 
 5. Add the density functions _SL_, _PW_ and _PL_ to the same plot using the `points()` function together with the `type="l"` argument.
 
-6. To be able to distinguish the distributions we add colors to the plot and since the distributions are overlapping we will work with transparent colors. The `palette()` function will set the color palette and transparency for coming plots. It takes for example a color palette function as argument. (Recall the boxplot session for color palettes). We will use four colors from the `terrain.colors()` pallet. The transparency is an argument in the color pallet, called `alpha`, that takes a number between 0-1 where 1 is non transparent and 0 is no color.  
+6. To be able to distinguish the distributions we add colors to the plot and since the distributions are overlapping we will work with transparent colors. The `palette()` function will set the color palette and transparency for coming plots. It takes for example a color palette function as argument. (Recall the boxplot session for color palettes). We will use four colors from the `terrain.colors()` palette. The transparency is an argument in the color pallet, called `alpha`, that takes a number between 0-1 where 1 is non transparent and 0 is no color.  
 
 
       a. Add the following code to your script and run it:
