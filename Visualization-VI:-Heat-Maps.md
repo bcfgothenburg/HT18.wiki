@@ -17,3 +17,4 @@ We will continue with the iris data set and do a heat map to see if the three di
 ***
 ### Next: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VII:-PCA)  
 ### Previous: [Venn Diagrams](https://github.com/bcfgothenburg/HT18/wiki/Visualization-V:-Venn-Diagrams)  
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
