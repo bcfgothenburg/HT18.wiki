@@ -1,7 +1,12 @@
-*	The next thing to do is to print the `Orange_out` data to a tab separated text file using the `write.table()` function. It is possible to look at tab separated files in Excel, but always start with a simple text editor as Excel may hide certain elements, and also make changes (for example the gene SEP15 may be interpreted as a date and turned into 01/09/2015 when imported into Excel). 
-    *	Play around with the different arguments in `write.table()` and see what happens.
-    *	Now use the `read.table()` function to read the same data into R again, and save it as `Orange_in`. 
-    *	Are `Orange_in` and `Orange_out` identical? Use the `summary()` function on each of them. Is there any difference? 
+When you work with your own data you usually have it stored in a file. When you generate results in R you most often want to print them into a file. The function `write.table()` can write a data frame into a text file. The function `read.table()` can read a text file into a data frame.
+
+1. Use the function `write.table()` to write the _Orange_out_ data frame into a text file. Remember to also give R the path to where you want to store the file.
+    
+   a. Play around with the different arguments in `write.table()` and see what happens.
+ 
+2. Use the `read.table()` function to read your file into R again. Save the data in a data frame called _Orange_in_. 
+ 
+   a. Are _Orange_in_ and _Orange_out_ identical? Use the `summary()` function on each of them. Is there any difference? 
 
 
 ***
