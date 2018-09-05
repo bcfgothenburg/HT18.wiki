@@ -73,3 +73,4 @@ Instead of looking at histograms we can calculate the density function for a vec
 ***
 ### Next: [Venn Diagrams](https://github.com/bcfgothenburg/HT18/wiki/Visualization-V:-Venn-Diagrams)  
 ### Previous: [More advanced settings for plot](https://github.com/bcfgothenburg/HT18/wiki/Visualization-III:-More-advanced-settings-for-plot)  
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
