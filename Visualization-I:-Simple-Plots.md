@@ -86,5 +86,4 @@ A boxplot can be used to compare summary statistics between a number of groups. 
 
 ***
 ### Next: [Simple settings for plots](https://github.com/bcfgothenburg/HT18/wiki/Visualization-II:-Simple-settings-for-plots)  
-
-
+### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
