@@ -15,6 +15,6 @@ We will continue with the iris data set and do a heat map to see if the three di
 3. You might also have the problem that you can't see the entire column names. There is an argument called `margins` that can adjust the margin size of the plot. Read in the help file how to adjust the margins.
 
 ***
-### Next: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VII:-PCA)  
+### Next: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/HT18/wiki/Visualization-VI:-PCA)  
 ### Previous: [Venn Diagrams](https://github.com/bcfgothenburg/HT18/wiki/Visualization-IV:-Venn-Diagrams)  
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
