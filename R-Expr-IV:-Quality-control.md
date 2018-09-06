@@ -18,7 +18,7 @@ Your data is currently saved as an _AffyBatch_ object, which cannot be handled b
 
    **b. Include the two MDSplots in your report.**
 
-**4. Write a comment in your report about the differences you can see before and after normalization and background correction.**
+4. **Write a comment in your report about the differences you can see before and after normalization and background correction.**
 
 
 
