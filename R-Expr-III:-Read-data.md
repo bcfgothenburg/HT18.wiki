@@ -12,20 +12,20 @@ All installed packages are saved in the same place, each one in a separate folde
 
 4. You can use the `dir()` function to look at what is in the current working directory. Also, you can use another file path as argument in `dir()` to look at another directory. 
 
-   a. Use `dir()` to take a look at what files are in your current working directory.
-   b. Use `dir()` to see what files are in the “extdata” folder. 
+   1. Use `dir()` to take a look at what files are in your current working directory.
+   2. Use `dir()` to see what files are in the “extdata” folder. 
 
 5. All files with a _.cel_ ending are data files, and the _targLimma.txt_ file is our targets file. 
 
-   a. Go to this directory in windows Explorer (or a similar file manager on other operating systems) and open _targLimma.txt_ in a text editor to see how it looks.
+   1. Go to this directory in windows Explorer (or a similar file manager on other operating systems) and open _targLimma.txt_ in a text editor to see how it looks.
 
-5. Now use the `readTargets()` function to read the targets file, and save it as a variable called _targets_. The file is already in a nice format, so all you need to input is the path to the file (which you stored in the variable _readdir_) and the name of the targets file. Use the help file for `readTargets()` if you don't know how to write the arguments. 
+6. Now use the `readTargets()` function to read the targets file, and save it as a variable called _targets_. The file is already in a nice format, so all you need to input is the path to the file (which you stored in the variable _readdir_) and the name of the targets file. Use the help file for `readTargets()` if you don't know how to write the arguments. 
 
-6. Take a look your targets object to learn what information is included.
+7. Take a look your targets object to learn what information is included.
 
-7. We will now read all the data into R. Since we work with Affymetrix data we use the `ReadAffy()` function from the _affy_ package.   
+8. We will now read all the data into R. Since we work with Affymetrix data we use the `ReadAffy()` function from the _affy_ package.   
 
-   a. Read in the data using the `ReadAffy()` function, and store it in an object called _rawData_. You will need to input a vector of filenames (using the `filenames` argument) and a path to the data files (using the `celfile.path` argument). By default the samples get the same names as the data files, but since you have a sample name vector in the targets data frame you can use this together with the `sampleNames` argument to give the samples proper names.
+   1. Read in the data using the `ReadAffy()` function, and store it in an object called _rawData_. You will need to input a vector of filenames (using the `filenames` argument) and a path to the data files (using the `celfile.path` argument). By default the samples get the same names as the data files, but since you have a sample name vector in the targets data frame you can use this together with the `sampleNames` argument to give the samples proper names.
 
 
 
