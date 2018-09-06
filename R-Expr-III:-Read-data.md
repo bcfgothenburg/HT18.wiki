@@ -23,13 +23,13 @@ All installed packages are saved in the same place, each one in a separate folde
 
 6. Take a look your targets object to learn what information is included.
 
-7. We will now read all the data into R. Since we work with Affymetrix data we use the `ReadAffy()` function from the _affy_ package.  You will need to input a vector of filenames (using the `filenames` argument) and a path to the data files (using the `celfile.path` argument). By default the samples get the same names as the data files, but since you have a sample name vector in the targets data frame you can use this together with the `sampleNames` argument to give the samples proper names. Picking file names and sample names from the same data frame makes sure that they are in the same order.
+7. We will now read all the data into R. Since we work with Affymetrix data we use the `ReadAffy()` function from the _affy_ package.   
 
-   a. Read in the data using the `ReadAffy()` function, and store it in an object called _rawData_.
+   a. Read in the data using the `ReadAffy()` function, and store it in an object called _rawData_. You will need to input a vector of filenames (using the `filenames` argument) and a path to the data files (using the `celfile.path` argument). By default the samples get the same names as the data files, but since you have a sample name vector in the targets data frame you can use this together with the `sampleNames` argument to give the samples proper names.
 
 
 
 ***
 ### Next: [Quality control](https://github.com/bcfgothenburg/HT18/wiki/R-Expr-IV:-Quality-control)  
-### Previous: [Install and load packages](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-II:-Install-and-load-packages)
+### Previous: [Install and load packages](https://github.com/bcfgothenburg/HT18/wiki/R-Expr-II:-Install-and-load-packages)
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
