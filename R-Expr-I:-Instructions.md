@@ -9,5 +9,5 @@ If you settle for a _Certificate of Participation_ you don't need to write the r
 Good Luck!
 
 ***
-### Next: [Install and load packages](https://github.com/bcfgothenburg/HT18/wiki/R-Expr-I:-Install-and-load-packages) 
+### Next: [Install and load packages](https://github.com/bcfgothenburg/HT18/wiki/R-Expr-II:-Install-and-load-packages) 
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data) 
