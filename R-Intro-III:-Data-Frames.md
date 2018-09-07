@@ -1,12 +1,12 @@
 1. Some data sets suitable for training and testing are always loaded when starting RStudio. One of these is _Orange_. Use the 
 
-   a. `head()`
+   1. `head()`
 
-   b. `tail()`
+   2. `tail()`
 
-   c. `summary()`
+   3. `summary()`
 
-   d. `dim()` 
+   4. `dim()` 
 
    functions to take a look at the data set. 
 
@@ -14,19 +14,19 @@
 
 3. Now, let’s say that we are only interested in tree number 3. 
 
-   a. First take a look at the column called _Tree_ using the dollar sign `$`.
+   1. First take a look at the column called _Tree_ using the dollar sign `$`.
 
-   b. Use the `==` command to find out which of the elements in this column that are equal to 3. Save the results in a variable that you call _Tree3_.
+   2. Use the `==` command to find out which of the elements in this column that are equal to 3. Save the results in a variable that you call _Tree3_.
 
-     ```
-     Tree3 <- Orange$Tree==3
-     ```
+        ```
+        Tree3 <- Orange$Tree==3
+        ```
 
-   c. Print out _Tree3_ in the console to se how it looks. What you got is a vector of _logical_ values. 
+   3. Print out _Tree3_ in the console to se how it looks. What you got is a vector of _logical_ values. 
 
-   d. Use the `which()` function with _Tree3_ as argument to get which places in the vector that contains `TRUE`. Save it into a variable called _ix_
+   4. Use the `which()` function with _Tree3_ as argument to get which places in the vector that contains `TRUE`. Save it into a variable called _ix_
 
-   e. Use square brackets `[]` to extract the part of the data frame that contains tree number 3. That is, extract the column named _Tree_ and the rows stored in your _ix_ variable. Save the results in a data frame called `Orange_out` in your script. 
+   5. Use square brackets `[]` to extract the part of the data frame that contains tree number 3. That is, extract the column named _Tree_ and the rows stored in your _ix_ variable. Save the results in a data frame called `Orange_out` in your script. 
 
       Remember that inside the square brackets you first tell which rows, then which columns you want to see, and an empty space means that all should be used. 
 
