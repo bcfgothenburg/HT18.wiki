@@ -4,7 +4,7 @@
 
 2. It is a good idea to complement your code with comments about what it does. You might know now what it is doing, but in a few weeks time you have probably forgotten it. All comments start with `#`. Anything written on a line after `#` will be disregarded when running the code.
 
-   a. In your script: Write a comment header with date, your name and a short description of what this script is. For example
+   1. In your script: Write a comment header with date, your name and a short description of what this script is. For example
 
    ```
    #2018-09-11, Anna Andersson
@@ -14,19 +14,19 @@
 
 3. Now, copy the expression you wrote in the console and place it in the script. 
 
-   a. Run the expression by placing your marker on the line (by clicking it), and then either click the “Run” button in the top left corner of the editor, or press Ctrl+Enter.
+   1. Run the expression by placing your marker on the line (by clicking it), and then either click the “Run” button in the top left corner of the editor, or press Ctrl+Enter.
 
-   b. Edit your code so that you save the expression into a variable called `my_expr` using the `<-` command. Run the code again
+   2. Edit your code so that you save the expression into a variable called `my_expr` using the `<-` command. Run the code again
 
-   c. On a new line use the `print()` function to print the value of your new variable.
+   3. On a new line use the `print()` function to print the value of your new variable.
 
       ```
       print( ... )
       ```
 
-   d. What happens if you put citation marks around the name of the variable in the `print()` function?
+   4. What happens if you put citation marks around the name of the variable in the `print()` function?
 
-   e. Run the entire script. You can do this by 
+   5. Run the entire script. You can do this by 
     *	marking all code (using the pointer or Ctrl+A) and press Ctrl+Enter, or
     *	marking all code and press the “Run” button, or
     *	pressing the “Source” button in the top right of the editor, which runs the entire script
