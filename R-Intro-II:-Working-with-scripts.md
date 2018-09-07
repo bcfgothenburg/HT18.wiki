@@ -6,10 +6,10 @@
 
    1. In your script: Write a comment header with date, your name and a short description of what this script is. For example
 
-   ```
-   #2018-09-11, Anna Andersson
-   #First exercise in the R course
-   ```
+      ```
+      #2018-09-11, Anna Andersson
+      #First exercise in the R course
+      ```
 
 
 3. Now, copy the expression you wrote in the console and place it in the script. 
@@ -27,10 +27,10 @@
    4. What happens if you put citation marks around the name of the variable in the `print()` function?
 
    5. Run the entire script. You can do this by 
-    *	marking all code (using the pointer or Ctrl+A) and press Ctrl+Enter, or
-    *	marking all code and press the “Run” button, or
-    *	pressing the “Source” button in the top right of the editor, which runs the entire script
-    *	Using the `source()` function, with the path to the script as argument, e.g:
+       *	marking all code (using the pointer or Ctrl+A) and press Ctrl+Enter, or
+       *	marking all code and press the “Run” button, or
+       *	pressing the “Source” button in the top right of the editor, which runs the entire script
+       *	Using the `source()` function, with the path to the script as argument, e.g:
 
         ```
          source("C:/My_R_Scripts/My_script.R")
