@@ -4,7 +4,7 @@ We will use the `plot()` function to take a closer look at the original _Orange_
 
 2. The plot function has a parameter called `col` that sets the colors of the points. Make all points blue by adding `col="blue"` to your code. Remember that different arguments need to be separated by commas.
 
-3. Copy the plotting code from _b_ and change the input to `col` from `"blue"` to `Orange$Tree`. What happens with the plot?
+3. Copy the plotting code from _2_ and change the input to `col` from `"blue"` to `Orange$Tree`. What happens with the plot?
 
 4. Use the `hist()` function to make histograms of the _circumference_ and _age_ (one at a time) from the data frame.
 
