@@ -2,7 +2,7 @@ Your data is currently saved as an _AffyBatch_ object, which cannot be handled b
 
 1. Apply the `rma()` function to your raw data both with and without normalization and background correction, and save it as two new variables with suitable names. 
 
-2. **Your data is now stored as an _ExpressoinSet_ object. We will look at it using a boxplot. The `boxplot()` function does not take an _ExpressionSet_ object as input since it expects a data frame or a matrix. Instead you can translate your _ExpressionSet_ object to a _data frame_ using the `exprs()` function.**
+2. **Your data is now stored as an _ExpressionSet_ object. We will look at it using a boxplot. The `boxplot()` function does not take an _ExpressionSet_ object as input since it expects a data frame or a matrix. Instead you can translate your _ExpressionSet_ object to a _data frame_ using the `exprs()` function.**
 
      1. **Use the `boxplot()` function together with the `exprs()`function to create one boxplots for each of your two _ExpressionSet_ objects. Also use the _main_ argument to set suitable titles to the two plots.**
 
