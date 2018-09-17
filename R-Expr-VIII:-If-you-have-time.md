@@ -5,7 +5,7 @@ This part is for you to learn some more if you still have some time left when yo
 
 2. The names of all the raw data files can be found in a column called _Array Data File_ in the sdrf-file. Rename this column to _FileName_ (in a text editor or excel) and try to read the file with `readTargets()`.
 
-3. Look at the targets data frame. There are a lot of missing values. Look where the _NA_ values start and compare with your text file at that location. Can you see something strange there?
+3. Look at the targets data frame. There are a lot of missing values. Look at the last column where you have data. Is it complete? Can you see something strange there?
 
 4. Remember that everything written after a `#` will be disregarded? It's the same in data files. The column causing the problems is not needed in the analysis, so you can remove it (or only the symbols that are causing the problem) and try to load the targets file again. 
 
