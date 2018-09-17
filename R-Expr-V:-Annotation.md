@@ -6,7 +6,7 @@
       head(fData(normData))
       ```
 
-   They are currently empty but you can get the row names with the function `rownames()`: 
+   As you saw, the feature data is currently empty but you can get the row names with the function `rownames()`: 
 
    ```
    rownames(head(fData(normData)))
