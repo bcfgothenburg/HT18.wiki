@@ -12,7 +12,7 @@ Your data is currently saved as an _AffyBatch_ object, which cannot be handled b
 
 3. **The `plotMDS()` function makes MDS plots. It can read _ExpressionSet_ objects so you don't need to use the `exprs()` function here.**
 
-     1. **Use the `plotMDS()`to create one MDS plot for each of your tow _ExpressionSet_ objects.** 
+     1. **Use the `plotMDS()`to create one MDS plot for each of your two _ExpressionSet_ objects.** 
 
     2. **Include the two MDSplots in your report.**
 
