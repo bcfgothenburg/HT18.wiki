@@ -16,7 +16,7 @@
 
    1. **Do a volcano plot where you highlight all genes that are significant after adjusting for multiple tests. You should use the _names_ arguments together with the _Symbol_ vector from the _genes_ data frame stored in your model fit.** 
 
-   2. **Save this this plot and include it in your report**
+   2. **Save this plot and include it in your report**
 
 
 
