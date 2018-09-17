@@ -14,9 +14,9 @@ Now the data is loaded and annotated. It's time to start analyzing the data!
       colnames(design) <- c( ... )
       ```
 
-2. Fit the linear models with the `lmFit()` functions using your normalized data and the design matrix as input. Save the result in a variable.
+2. Create a contrast matrix with the `makeContrasts()` function. You only need to create one contrast, Present-Absent, in this case.
 
-3. Create a contrast matrix with the `makeContrasts()` function. You only need to create one contrast, Present-Absent, in this case. 
+3. Fit the linear models with the `lmFit()` functions using your normalized data and the design matrix as input. Save the result in a variable. 
 
 4. Compute coefficients and errors with `contrasts.fit()` and store the results in a variable.
 
