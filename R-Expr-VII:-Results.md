@@ -4,7 +4,7 @@
 
    2. **Use the number of probes together with your linear fit as arguments to the `topTable()` function to create a table with all probes.** 
 
-   3. **How many probes that have significant adjusted p-values on the 0.05 level. Write this value in your report**
+   3. **How many probes that have significant adjusted p-values on the 0.05 level? Write this value in your report**
 
 2. The `decideTests()` function returns a 0 for each non-significant test, a 1 if upregulated, and -1 if downregulated. 
 
