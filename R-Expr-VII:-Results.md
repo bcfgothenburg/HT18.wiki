@@ -2,7 +2,7 @@
 
    1. **Use the `nrow()` function to find out the number of probes in your data.** 
 
-   2. **Use the number of probes together with your linear fit as arguments to the `topTable()` function to create a top table with all probes.** 
+   2. **Use the number of probes together with your linear fit as arguments to the `topTable()` function to create a table with all probes.** 
 
    3. **Write in your report how many probes that have significant adjusted p-values on the 0.05 level.**
 
