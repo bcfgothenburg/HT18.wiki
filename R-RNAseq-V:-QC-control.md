@@ -6,7 +6,7 @@ There are two main data transformation functions within DESeq, one is the ``rlog
 
 1. Let's use the ``rlogTransformation()`` on the _``dds``_ object and store it in an object called _``rld``_. Feel free to use ``varianceStabilizingTransformation()`` as well, just keep track of it by naming the resulting object as _``vsd``_
 
-2. Explore your transformed data 
+2. Explore your transformed data. Use the ``assay()`` function.
 
 3. Use the ``plotPCA()`` function on the transformed object
 
@@ -21,7 +21,9 @@ Here we will evaluate how similar or different the samples are based on the over
 
 1. Calculate the euclidean distance of the transformed data using the ``dist()`` function. Remember that you would need to transpose the data since we want to calculate the distance between samples rather than among genes. So we need the samples as rows rather than columns
 
-2. Use ``pheatmap()`` to plot your distance matrix
+2. Create the corresponding matrix with the ``as.matrix()`` function
+ 
+3. Use ``pheatmap()`` to plot your distance matrix
 
 >Q. What can you conclude from this plot?
 
