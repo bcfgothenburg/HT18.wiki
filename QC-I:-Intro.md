@@ -1,0 +1,39 @@
+### Course: HT18 Analysis-of-next-generation-sequencing-data (SC00024)
+<hr>
+
+**The purpose of this exercise is to introduce you to common tools to 
+asses the quality of sequencing data and filter it according.**
+
+>Your task is to run different tools for quality control (FastQC, FastQ Screen and multiQC) and filtering (FASTX Toolkit, Trim Galore! and PRINSEQ) of sequencing data . <br><br>Write a report where you shortly describe the differences/advantages/drawbacks of the different tools. Justify your preference towards any of the tools.
+
+>>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report.
+
+## The Data
+
+Our data involves sequencing data from different sequencing applications:
+
+* http://onlinelibrary.wiley.com/doi/10.1002/mgg3.115/full
+* https://www.encodeproject.org/: ENCFF121FBT, ENCFF931PQC, ENCFF836ILC, ENCFF263KEN, ENCFF831GJV, ENCFF017GWO
+* http://www.ebi.ac.uk/ena: ERR1523947, ERR1523948, ERR1523949
+* Other data courtesy of JBP and CJ
+
+## The server
+
+Connect to the server using MobaXterm (PC users) or your local Terminal (MACS users):
+```
+    ssh -X your_account@rudy.biomedicine.gu.se
+```
+
+Set the environment by:
+
+```
+   cp /home/teacher3/.bashrc .
+   source .bashrc
+```
+
+This file contains the paths to some tools you will be using.
+
+***
+### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT18/wiki/QC-II:-Quality-check)
+
+### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT18/wiki/Analysis-of-next-generation-sequencing-data)
