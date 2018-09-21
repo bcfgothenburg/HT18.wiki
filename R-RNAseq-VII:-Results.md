@@ -13,9 +13,9 @@ Let's sort our data
 
 4. Use this object as index to display the ordered genes. Store the results in an object named _``res_sig_sorted``_
 
->Q. What are the most upregulated and downregulated genes?
+>Q. Is the most significant gene, up or down regulated? 
 
->Q. Is the most significant gene, up or down regulated? Sort your data based on their ``padj``
+>Q. What are the most upregulated and downregulated genes? Sort your data based on their ``log2FoldChange``
 
 At this point, you can save your results into a file. You could use the ``write.table()`` function for instance.
 
@@ -38,7 +38,7 @@ Then we can calculate the difference of the counts to the mean
 sig2heatmap_Mean <- sig2heatmap - rowMeans(sig2heatmap)
 ```
 
-Use the ``pheatmap()`` function to plot this object using. Remember to use the color scheme we set at the beginning. Besides to make it prettier try the ``show_rownames`` argument.
+Use the ``pheatmap()`` function to plot this object. Remember to use the color scheme we set at the beginning. Besides, to make it prettier try the ``show_rownames`` argument.
  
 >Q. What does the heatmap tell you?
 
