@@ -15,7 +15,7 @@ where `myMinfiBC` contains the background corrected data.
 
 ### Questions:
 
-6. Minfi also has a function to check the gender of each sample, `plotSex()`. Apply this function to your QC object and compare the plot to your sample sheet. Hand in the plot and your conclusion of the comparison.
+6. Minfi also has functions to check the gender of each sample, `plotSex()` and `getSex()`. Apply these functions to your myMinfiPP object and compare to your sample sheet. The `plotSex()` function will give an error message, find out why.
 7. Which normalization method did you use with `minfi`?
 
 ***
