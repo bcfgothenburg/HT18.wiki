@@ -5,6 +5,11 @@
 
   * [Tutorial file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop_v3.xlsx?raw=true) 
 
+## Excel practicle
+
+  * [Practicle file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop_v3.xlsx?raw=true) 
+  * [Module 1 data] (https://github.com/bcfgothenburg/HT18)
+
 ## Links
 
   * [How to use Excel](https://www.wikihow.com/Use-Excel) 
