@@ -8,7 +8,7 @@
 ## Excel practicle
 
   * [Practicle file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop_v3.xlsx?raw=true) 
-  * [Module 1 data] (https://github.com/bcfgothenburg/HT18)
+  * [Module 1 data](https://github.com/bcfgothenburg/HT18)
 
 ## Links
 
