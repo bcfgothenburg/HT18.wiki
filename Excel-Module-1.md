@@ -1,3 +1,33 @@
+
+# Description of the Data
+
+The data used in this exercise are from the Framingham Heart Study (http://www.nhlbi.nih.gov/about/framingham/).  These data are a subset of that database (selected variables for men and women aged 60-62 years old at study initiation in 1948).  The variable names (bolded), codes, and definitions are listed below.
+
+|ID|Case identification number.|
+|---|---|
+|EntrDate|Date entered the study.|
+|ExitDate|Date died or date of the 18 year follow-up examination if living.|
+|CHD|Coronary heart disease diagnosis|
+|0|No evidence of CHD|
+|1|Pre-existing CHD at study entry.|
+|SBP|Systolic blood pressure in mm Hg at study entry.|
+|DBP|Diastolic blood pressure in mm Hg at study entry.|
+|CHOL|Serum cholesterol in mg/100 ml at study entry.|
+|FRW|Ratio of the patient’s weight to the median weight for their sex-height group.|
+|CIG|Number of cigarettes smoked per day (to the nearest five).|
+|Death||	
+|0|	Alive at follow up.|
+|1|	Dead at follow up.|
+|Cause|Cause of death.|
+|alive|living at follow up|
+|chd|coronary heart disease|
+|othercvd|other cardiovascular disease|
+|stroke|Stroke|
+|cancer|cancer|
+|other|other cause of death |
+
+# Data
+
 |ID|Entrdate|Exitdate|CHD|SBP|DBP|Dead|Cause|
 |---|---|---|---|---|---|---|---|
 |628|10/22/1948|03/24/1961|0|142|66|1|othercvd|
