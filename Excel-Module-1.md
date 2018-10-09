@@ -1,7 +1,7 @@
 
 # Description of the Data
 
-The data used in this exercise are from the Framingham Heart Study (http://www.nhlbi.nih.gov/about/framingham/).  These data are a subset of that database (selected variables for men and women aged 60-62 years old at study initiation in 1948).  The variable names (bolded), codes, and definitions are listed below.
+The data used in this exercise are from the Framingham Heart Study (https://www.framinghamheartstudy.org/).  These data are a subset of that database (selected variables for men and women aged 60-62 years old at study initiation in 1948).  The variable names (bolded), codes, and definitions are listed below.
 
 |ID|Case identification number.|
 |---|---|
