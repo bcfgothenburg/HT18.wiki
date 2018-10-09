@@ -5,16 +5,16 @@ The data used in this exercise are from the Framingham Heart Study (http://www.n
 
 |ID|Case identification number.|
 |---|---|
-|EntrDate|Date entered the study.|
-|ExitDate|Date died or date of the 18 year follow-up examination if living.|
+|**EntrDate**|**Date entered the study.**|
+|**ExitDate**|**Date died or date of the 18 year follow-up examination if living.**|
 |**CHD**|**Coronary heart disease diagnosis**|
 |0|No evidence of CHD|
 |1|Pre-existing CHD at study entry.|
-|SBP|Systolic blood pressure in mm Hg at study entry|
-|DBP|Diastolic blood pressure in mm Hg at study entry|
-|CHOL|Serum cholesterol in mg/100 ml at study entry)
-|FRW|Ratio of the patient’s weight to the median weight for their sex-height group|
-|CIG|Number of cigarettes smoked per day (to the nearest five)|
+|**SBP**|**Systolic blood pressure in mm Hg at study entry**|
+|**DBP**|**Diastolic blood pressure in mm Hg at study entry**|
+|**CHOL**|**Serum cholesterol in mg/100 ml at study entry**|
+|**FRW**|**Ratio of the patient’s weight to the median weight for their sex-height group**|
+|**CIG**|**Number of cigarettes smoked per day (to the nearest five)**|
 |**Death**||	
 |0|	Alive at follow up.|
 |1|	Dead at follow up.|
