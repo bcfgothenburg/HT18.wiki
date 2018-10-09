@@ -31,7 +31,7 @@ Set the environment by:
    source .bashrc
 ```
 
-This file contains the paths to some tools you will be using.
+This file contains the paths to some tools you will be using. Have a look if you want.
 
 ***
 ### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT18/wiki/QC-II:-Quality-check)
