@@ -21,7 +21,7 @@ Our data involves sequencing data from different sequencing applications:
 
 Connect to the server using MobaXterm (PC users) or your local Terminal (MACS users):
 ```
-    ssh -X your_account@rudy.biomedicine.gu.se
+    ssh -Y your_account@rudy.biomedicine.gu.se
 ```
 
 Set the environment by:
