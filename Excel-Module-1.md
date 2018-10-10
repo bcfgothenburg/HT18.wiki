@@ -29,7 +29,7 @@ The data used in this exercise are from the Framingham Heart Study (https://www.
 # Data
 
 ## As Text File
-[Text file](https://raw.githubusercontent.com/bcfgothenburg/HT18/blob/master/Module1Dataset.txt)
+[Text file](https://github.com/bcfgothenburg/HT18/blob/master/Module1Dataset.txt?raw=true)
 
 ## As HTML Table
 |ID|Entrdate|Exitdate|CHD|SBP|DBP|Dead|Cause|
