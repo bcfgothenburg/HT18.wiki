@@ -28,6 +28,10 @@ The data used in this exercise are from the Framingham Heart Study (https://www.
 
 # Data
 
+## As Text File
+[Text file](https://github.com/bcfgothenburg/HT18/blob/master/Module1Dataset.txt)
+
+## As HTML Table
 |ID|Entrdate|Exitdate|CHD|SBP|DBP|Dead|Cause|
 |---|---|---|---|---|---|---|---|
 |628|10/22/1948|03/24/1961|0|142|66|1|othercvd|
