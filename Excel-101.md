@@ -1,4 +1,4 @@
-### Excel 101: Crash curse
+### Excel 101: Crash course
 <hr>
 
 ## Workshop Material
