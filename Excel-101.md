@@ -5,9 +5,9 @@
 
   * [Tutorial file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop_v3.xlsx?raw=true) 
 
-## Excel practicle
+## Excel practical
 
-  * [Practicle file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop_v3.xlsx?raw=true) 
+  * [practical file](https://github.com/bcfgothenburg/HT18/blob/master/Excel_101_Workshop_v3.xlsx?raw=true) 
   * [Module 1 data](https://github.com/bcfgothenburg/HT18/wiki/Excel-Module-1)
   * [Module 4 data](https://github.com/bcfgothenburg/HT18/wiki/Module-4-filtering-and-Sorting)
   * [Module 7 data](https://github.com/bcfgothenburg/HT18/wiki/Module-7-Gene-Expression)
