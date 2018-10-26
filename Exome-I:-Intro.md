@@ -1,4 +1,4 @@
-### Course: HT18 Analysis of NGS data (SC00024)
+### Course: HT18 Analysis-of-next-generation-sequencing-data (SC00024)
 <hr>
 
 **The purpose of this exercise for you to become familiar with the workflow used to analyze targeted sequencing data.**
