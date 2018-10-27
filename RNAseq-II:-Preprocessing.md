@@ -43,13 +43,13 @@ for i in  *sortedByCoord.out.bam; do samtools flagstat $i > ${i%.bam}.flagstat; 
 ```
 Merge the reports using ``multiqc``. Have a look at the multiqc output.
 
->Q2. Which samples has the largest amount of total reads? How many reads? 
+>Q2. Which sample has the largest amount of total reads? How many reads? 
 
 >Q3. Do you think the people involved in the study are male or female? 
 
-The header of the alignment file contains information of present chromosomes but also how the command line for the sample was run. This can be handy if you don't know how the alignment was created. Use ``samtools`` view  with the ``-H`` flag to display the header. 
+The header of the alignment file contains information of present chromosomes but also how the command line for the sample was run. This can be handy if you don't know how the alignment was created. Use ``samtools view`` with the ``-H`` flag to display the header. 
 
->Q4. Which aligner was used to ma the reads? 
+>Q4. Which aligner was used to map the reads? 
 
 ## Alignment QC using RseqC 
 
@@ -123,7 +123,7 @@ _Obs! Please ignore the warnings from htseq that tells you about missing pairs. 
 
 >Q13. How many genes do you have in the count file that have no expression? 
  
->Q14. Which gene have the highest amount of count? 
+>Q14. Which gene hasthe highest amount of count? 
 
 Have a look at end of the count file. Here we have statistics about the alignment and how many reads that were mapped towards annotated features. After assessing these statistics, always remove them before the differential expression (DE) analysis so these numbers won't affect the following steps. 
 
