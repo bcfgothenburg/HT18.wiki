@@ -12,7 +12,7 @@ You will be using 3 different datasets:
 
 1. Pre processing of RNAseq data: Leishmaniasis samples from healthy and affected individuals
 2. DE paired analysis: Treatment comparison in parathyroid tumors (in R)
-3. Time course analysis: expression patterns of 2 yeast strains over time when exposed to oxidative stress (in R)
+3. Time course analysis: Expression patterns of 2 yeast strains over time when exposed to oxidative stress (in R)
 
 Connect to the server using MobaXterm (PC users) or your local Terminal (MACS users):
 ```
