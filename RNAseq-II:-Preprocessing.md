@@ -93,7 +93,7 @@ Have a look at the CIGAR string (column 6).
 
 >Q9. Explain the CIGAR string
 
-Now have have a look at the reads that match the ``ERR1523942.19663997`` identifier. 
+Now have a look at the reads that match the ``ERR1523942.19663997`` identifier. 
 
 Here you can find an ``S``, which stands for soft clipping. Soft clipping happens when the first part of the read is clipped away while the second part of the read maps perfectly. This might be due to many things: there might be a drop in the sequencing quality or a problem in the alignment. However this might also be a clue about possible fusions (one part of the gene being inserted somewhere else in the genome). Have this in mind when we are going to the following section about IGV. 
 
