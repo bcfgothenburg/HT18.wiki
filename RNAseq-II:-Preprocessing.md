@@ -77,7 +77,7 @@ Use ``samtools view`` with the flag for filter ``-f`` to extract all the unmappe
 
 ### Investigating unmapped reads
 
-From the unmapped file extract the sequence from the read ``ERR1523942.5750075``
+From the unmapped file extract the sequence from the read ``ERR1523942.2270759``
 
 >Q8. Why didn't this sequence mapped to our reference genome? Hint: Use [blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) to identify the origin of this sequence. Select the ``nr`` database. 
 
