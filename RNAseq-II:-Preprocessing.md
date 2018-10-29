@@ -73,7 +73,9 @@ We can also use [samtools](http://www.htslib.org/doc/samtools.html) to inspect a
 
 Use ``samtools view`` with the flag for filter ``-f`` to extract all the unmapped reads from the ``Ctrl1Aligned.sortedByCoord.out.bam`` and save to a new file. You can use [this](https://broadinstitute.github.io/picard/explain-flags.html) page to find the correct value to ``-f``. The flag values are found in the second column in the alignment file and contains the properties of the different reads (mapped, unmapped, first in pair, mapping strain etc).  
 
->Q7. How many unmapped reads were there? 
+Extract all mapped read from chr5 and save it as ``Ctrl1Aligned_chr5.sortedByCoord.out.bam``. Don't forget to create the corresponding index file.
+
+>Q7. How many unmapped reads did you have? How many reads are mapped to chr5? 
 
 ### Investigating unmapped reads
 
@@ -85,29 +87,31 @@ From the unmapped file extract the sequence from the read ``ERR1523942.2270759``
 
 Let's have a look at the CIGAR string, which contains information about how the read mapped. For instance, an ``M`` means a match while an ``N`` means that there has been a (large) skip in the alignment compared to the reference. The ``N`` is quite common in RNA-seq.
 
-Extract both reads that match the ``ERR1523948.6246788`` identifier from ``VL2Aligned.sortedByCoord.out.bam``. 
+Extract the reads that match the ``ERR1523942.7025689`` identifier from ``Ctrl1Aligned_chr5.sortedByCoord.out.bam``. Have [this](https://broadinstitute.github.io/picard/explain-flags.html) page in mind.
 
-For the first in pair read (remember [this](https://broadinstitute.github.io/picard/explain-flags.html) page) have a look at the CIGAR string (column 6). 
+Have a look at the CIGAR string (column 6). 
 
 >Q9. Explain the CIGAR string
 
-Next have a look at the second in pair read. 
+Now have have a look at the reads that match the ``ERR1523942.19663997`` identifier. 
 
 Here you can find an ``S``, which stands for soft clipping. Soft clipping happens when the first part of the read is clipped away while the second part of the read maps perfectly. This might be due to many things: there might be a drop in the sequencing quality or a problem in the alignment. However this might also be a clue about possible fusions (one part of the gene being inserted somewhere else in the genome). Have this in mind when we are going to the following section about IGV. 
 
 ## Visualization with IGV 
 
-Load ``VL2Aligned.sortedByCoord.out.bam`` into [IGV](http://software.broadinstitute.org/software/igv/). Make sure that you have the alignment file and the indexed file in the same folder.
+Load ``Ctrl1Aligned_chr5.sortedByCoord.out.bam`` into [IGV](http://software.broadinstitute.org/software/igv/). Make sure that you have the alignment file and the indexed file in the same folder.
 
->Q10. Is the alignment is stranded or not? Does it agree with what you found using the ``infer_experiment.py`` script? 
+>Q10. Is the alignment stranded or not? Does it agree with what you found using the ``infer_experiment.py`` script? 
 
-Zoom in so you can see the ``ERR1523948.6246788``
+Zoom in so you can see the ``ERR1523942.7025689``
 
 >Q11. To which region does the ``N`` of the CIGAR string corresponds to? Would you have a higher/lower proportion of ``Ns`` in your alignments if you would've mapped towards the transcriptome instead of the entire reference genome?
 
 Now let's have a look a the soft clipped reads. Go to ``View -> Preferences -> Alignments -> Show soft-clipped bases`` if it is not already enabled. 
 
->Q12. Are the soft-clipped reads evenly distributed across the bam file?  
+Zoom in to ``ERR1523942.19663997``.
+
+>Q12.  What is the nucleotide sequence that has been soft-clipped? 
 
 ## Gene counts
 
@@ -123,7 +127,7 @@ _Obs! Please ignore the warnings from htseq that tells you about missing pairs. 
 
 >Q13. How many genes do you have in the count file that have no expression? 
  
->Q14. Which gene hasthe highest amount of count? 
+>Q14. Which gene has the highest amount of count? 
 
 Have a look at end of the count file. Here we have statistics about the alignment and how many reads that were mapped towards annotated features. After assessing these statistics, always remove them before the differential expression (DE) analysis so these numbers won't affect the following steps. 
 
