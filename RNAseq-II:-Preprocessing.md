@@ -45,11 +45,9 @@ Merge the reports using ``multiqc``. Have a look at the multiqc output.
 
 >Q2. Which sample has the largest amount of total reads? How many reads? 
 
->Q3. Do you think the people involved in the study are male or female? 
-
 The header of the alignment file contains information of present chromosomes but also how the command line for the sample was run. This can be handy if you don't know how the alignment was created. Use ``samtools view`` with the ``-H`` flag to display the header. 
 
->Q4. Which aligner was used to map the reads? 
+>Q3. Which aligner was used to map the reads? 
 
 ## Alignment QC using RseqC 
 
@@ -59,11 +57,11 @@ The script ``infer_experiment.py`` from RSeQC is really handy when you want info
 
 Run the script ``infer_experiment.py`` on one of the alignments. Use the ``hg19_RefSeq.bed`` as reference gene model. 
 
->Q5. What RNA-seq experiment design did you infer? 
+>Q4. What RNA-seq experiment design did you infer? 
 
 Sometimes you can have problems with the RNA being fragmented (e.g degraded). You can detect this by having more coverage over the RNA at one end compared to the other. You can display this using ``geneBody_coverage.py``. The fragmentation analysis is really slow so to save time this has been already run. Copy the ``geneBodyCoverage.curves.pdf`` plot from ``/home/teacher11/Analysis_of_NGS_data_RNA_seq`` 
 
->Q6. Do you think we have a problem with fragmentation? 
+>Q5. Do you think we have a problem with fragmentation? 
 
 ## Working with the bam file
 
@@ -75,13 +73,13 @@ Use ``samtools view`` with the flag for filter ``-f`` to extract all the unmappe
 
 Extract all mapped read from chr5 and save it as ``Ctrl1Aligned_chr5.sortedByCoord.out.bam``. Don't forget to create the corresponding index file.
 
->Q7. How many unmapped reads did you have? How many reads are mapped to chr5? 
+>Q6. How many unmapped reads did you have? How many reads are mapped to chr5? 
 
 ### Investigating unmapped reads
 
 From the unmapped file extract the sequence from the read ``ERR1523942.2270759``
 
->Q8. Why didn't this sequence mapped to our reference genome? Hint: Use [blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) to identify the origin of this sequence. Select the ``nr`` database. 
+>Q7. Why didn't this sequence mapped to our reference genome? Hint: Use [blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome) to identify the origin of this sequence. Select the ``nr`` database. 
 
 ### Understanding CIGAR string
 
@@ -91,7 +89,7 @@ Extract the reads that match the ``ERR1523942.7025689`` identifier from ``Ctrl1A
 
 Have a look at the CIGAR string (column 6). 
 
->Q9. Explain the CIGAR string
+>Q8. Explain the CIGAR string
 
 Now have a look at the reads that match the ``ERR1523942.19663997`` identifier. 
 
@@ -101,17 +99,17 @@ Here you can find an ``S``, which stands for soft clipping. Soft clipping happen
 
 Load ``Ctrl1Aligned_chr5.sortedByCoord.out.bam`` into [IGV](http://software.broadinstitute.org/software/igv/). Make sure that you have the alignment file and the indexed file in the same folder.
 
->Q10. Is the alignment stranded or not? Does it agree with what you found using the ``infer_experiment.py`` script? 
+>Q9. Is the alignment stranded or not? Does it agree with what you found using the ``infer_experiment.py`` script? 
 
 Zoom in so you can see the ``ERR1523942.7025689``
 
->Q11. To which region does the ``N`` of the CIGAR string corresponds to? Would you have a higher/lower proportion of ``Ns`` in your alignments if you would've mapped towards the transcriptome instead of the entire reference genome?
+>Q10. To which region does the ``N`` of the CIGAR string corresponds to? Would you have a higher/lower proportion of ``Ns`` in your alignments if you would've mapped towards the transcriptome instead of the entire reference genome?
 
 Now let's have a look a the soft clipped reads. Go to ``View -> Preferences -> Alignments -> Show soft-clipped bases`` if it is not already enabled. 
 
 Zoom in to ``ERR1523942.19663997``.
 
->Q12.  What is the nucleotide sequence that has been soft-clipped? 
+>Q11.  What is the nucleotide sequence that has been soft-clipped? 
 
 ## Gene counts
 
@@ -125,15 +123,15 @@ Run ``htseq-count`` on your sam file. Use ``Homo_sapiens.GRCh37.75_chr21.gtf`` a
 
 _Obs! Please ignore the warnings from htseq that tells you about missing pairs. This is because you only extracted reads towards chromosome 21. The missing pairs are mapping towards other chromosomes_
 
->Q13. How many genes do you have in the count file that have no expression? 
+>Q12. How many genes do you have in the count file that have no expression? 
  
->Q14. Which gene has the highest amount of count? 
+>Q13. Which gene has the highest amount of count? 
 
 Have a look at end of the count file. Here we have statistics about the alignment and how many reads that were mapped towards annotated features. After assessing these statistics, always remove them before the differential expression (DE) analysis so these numbers won't affect the following steps. 
 
 ``DESeq2``, one of the statistical packages to perform DE analysis, needs a count matrix as input meaning you have to merge all your count files so all columns represent one sample and all the rows represent one gene. Go to the count folder and create such matrix. Hint: you can use ``paste``, which helps you to merge data files horizontally. Before using ``paste`` you need to know that the gene tables are in the same order and contains the same amount of data.
 
->Q15. What are the dimensions of your matrix? 
+>Q14. What are the dimensions of your matrix? 
 
 
 The next step is to analyze the data in DEseq2. For this analysis we will be using two other datasets, so we can explore paired data and time series analysis. If you have time at the end of the practical, you can follow [this copy/paste](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-III:-Differential-expression-analysis) instructions or [this more open](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-III-:Install-and-load-packages) instructions to perform the DE analysis of this _Leishmania_ dataset.
