@@ -115,6 +115,7 @@ res_DPN_OHT_paired_top
 You can also generate a heatmap of the normalized counts:
 
 ```r
+vsd <- vst(dsp, blind = FALSE)
 res_DPN_OHT_paired_top2heatmap <- assay(vsd)[rownames(assay(vsd))%in%rownames(res_DPN_OHT_paired_top),]
 res_DPN_OHT_paired_top2heatmap_Mean <- res_DPN_OHT_paired_top2heatmap - rowMeans(res_DPN_OHT_paired_top2heatmap)
 library(pheatmap)
