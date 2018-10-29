@@ -1,7 +1,7 @@
 ### Course: HT18 Analysis-of-next-generation-sequencing-data (SC00024)
 <hr>
 
-## DE analysis (DESeq2)
+## Paired DE analysis (DESeq2)
 
 Now you will use ``DESeq2``, an R package that estimates variance-mean dependence in count data from high-throughput sequencing assays and tests for differential expression based on a model using the negative binomial distribution. In this exercise you will try some different design options.
 
@@ -19,7 +19,7 @@ Select your working directory (where you have the ``counts_para.txt`` file) by c
 
  ``Session -> Set Working Directory -> Choose directory``
 
-**_Copy/paste the following code but try to understand what each line is doing_**
+_Copy/paste the following code but try to understand what each line is doing_
 
 Let's load the program ``DESeq2`` and read the count data (``counts_para.txt``) and information about the samples (``Para_samples.txt``):
 
@@ -124,7 +124,7 @@ pheatmap(res_DPN_OHT_paired_top2heatmap_Mean, main="res_DPN_OHT_paired top 20 ge
 And add some annotation for a easier interpretation:
 
 ```r
-# Defining the Control and the Visceral Leishmaniasis group for plotting
+# Defining the annotation
 annotation_col <- data.frame(
   Treatment = c("Ctrl", "Ctrl", "DPN", "DPN", "OHT","OHT","Ctrl", "Ctrl", "DPN", "DPN", "OHT","OHT","Ctrl", "Ctrl", "DPN", "DPN", "OHT","Ctrl", "Ctrl", "DPN", "DPN", "OHT", "OHT"),
   Patient = c("A","A","A","A","A","A","B","B","B","B","B","B","C","C","C","C","C","C","D","D","D","D","D")
@@ -147,7 +147,7 @@ Remember that you can save these results for processing outside R:
 write.table(res_DPN_OHT_paired, file="res_DPN_OHT_paired.txt", col.names=TRUE, row.names=TRUE, sep="\t", quote=FALSE, na="NA")
 ```
 
-# Time course analysis
+## Time course analysis
 
 We will now look at a another dataset, that you can download from bioconductor. In the R terminal type:
 
@@ -156,9 +156,9 @@ source("https://bioconductor.org/biocLite.R")
 biocLite("fission")
 ```
 
-In this example yeast was exposed to oxidative stress, and half of the samples contained a deletion of a locus that affects expression levels of the **atf21** gene. 
+In this example yeast was exposed to oxidative stress, and half of the samples contained a deletion of a locus that affects expression levels of the *_atf21_* gene. 
 
-Load the data "fission" into R and look at the data:
+Load the data ``fission`` into R and look at the data:
 
 ```r
 library("fission")
@@ -201,7 +201,7 @@ res$symbol <- mcols(dds)$symbol
 head(res[order(res$padj),], 10)
 ```
 
->Q25. Is the "atf21" gene, known to be affected, among the differentially expressed? 
+>Q25. Is the *_atf21_* gene, known to be affected, among the differentially expressed? 
 
 Now we will transform data in a form that make it more suitable for clustering and visualisation:
 
