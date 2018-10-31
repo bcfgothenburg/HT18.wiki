@@ -167,6 +167,7 @@ data("fission")                                          #load specified dataset
 fission
 ```
 >Q20. What information do you have in the columns of the dataset fission?
+
 >Q21. How many genes are there in the dataset?
 
 And then find out some more about the column data:
