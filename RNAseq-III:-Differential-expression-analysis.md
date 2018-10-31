@@ -50,7 +50,7 @@ vsd <- vst(dst, blind = FALSE)                           # blind means the dispe
 plotPCA( vsd, intgroup = c( "patient", "treatment"))
 ```
 
->Q16. What does the PCA plot tell you? What type of data cluster together?
+>Q15. What does the PCA plot tell you? What type of data cluster together?
 
 Let's have a look at the results from the DE analysis:
 
@@ -60,7 +60,7 @@ res_DPN <-results(dst,name="treatment_DPN_vs_Control")    # extracting DPN_vs_Co
 head(res_DPN[order(res_DPN$padj),], 10)                   # look at 10 most associated for DPN treatment
 ```
 
->Q17. Do you find any significantly (padj < 0.05) differentially expressed genes?
+>Q16. Do you find any significantly (padj < 0.05) differentially expressed genes?
 
 Another way to visualize the amount of significant genes is by plotting a histogram of the adjusted pvalues:
 
@@ -80,9 +80,9 @@ res_DPN_paired <-results(dsp,name="treatment_DPN_vs_Control")
 head(res_DPN_paired[order(res_DPN_paired$padj),], 10)
 ```
 
->Q18. Do you find any significant DEG now when using this paired design instead? 
+>Q17. Do you find any significant DEG now when using this paired design instead? 
 
->Q19. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
+>Q18. Generate a histogram of the adjusted values for this paired design and compare it to the one from the previous design. Why are they different?
 
 You can also check differences between the two treatments **DPN** and **OHT** using the contrast argument:
 
@@ -96,7 +96,7 @@ And check statistically significant genes:
 res_DPN_OHT_paired_sig <- res_DPN_OHT_paired[ which(res_DPN_OHT_paired$padj < 0.01), ]
 res_DPN_OHT_paired_sig
 ```
->Q20. How many genes have a adjusted p-value < 0.01?
+>Q19. How many genes have a adjusted p-value < 0.01?
 
 You can also generate an ``MA plot`` to visualize the log2 fold changes vs the mean normalized counts of all genes (dots in the plot), where a red dot shows statistically significant genes:
 
@@ -166,15 +166,15 @@ library("fission")
 data("fission")                                          #load specified dataset
 fission
 ```
->Q21. What information do you have in the columns of the dataset fission?
->Q22. How many genes are there in the dataset?
+>Q20. What information do you have in the columns of the dataset fission?
+>Q21. How many genes are there in the dataset?
 
 And then find out some more about the column data:
 
 ```r
 data.frame(colData(fission))
 ```
->Q23. At how many time-points was the expression measured?
+>Q22. At how many time-points was the expression measured?
 
 Remember it is important that the samples IDs are in the same order in colData and in the dataset. Look at all colnames and compare to colData rows.
 
@@ -184,7 +184,7 @@ rownames(colData(fission))
 all(colnames(fission) == rownames(colData(fission)))
 ```
 
->Q24. Are the IDs in the same order?
+>Q23. Are the IDs in the same order?
 
 We will first use a simple design where we just compare mutants and wild type not taken into account differences at specific time points:
 
@@ -202,7 +202,7 @@ res$symbol <- mcols(dds)$symbol
 head(res[order(res$padj),], 10)
 ```
 
->Q25. Is the *_atf21_* gene, known to be affected, among the differentially expressed? 
+>Q24. Is the *_atf21_* gene, known to be affected, among the differentially expressed? 
 
 Now we will transform data in a form that make it more suitable for clustering and visualisation:
 
@@ -229,7 +229,7 @@ plotPCA( vsd, intgroup = c( "strain")) -> p3
 grid.arrange(p1,p2,p3)
 ```
 
->Q26. Try to analyze the plots. What can you conclude about the data? 
+>Q25. Try to analyze the plots. What can you conclude about the data? 
 
 Now we will try another design formula that models the strain difference at time 0, the difference over time, and any strain-specific differences over time (the interaction term strain:minute ).
 
@@ -268,7 +268,7 @@ aes(x = as.numeric(minute), y = count, color = strain, group = strain)) +
 geom_point() + geom_smooth(se = FALSE, method = "loess") + scale_y_log10()
 ```
 
->Q27. From this plot can you explain why you didn't see "atf21" among your most differentially expressed in your previous design?
+>Q26. From this plot can you explain why you didn't see "atf21" among your most differentially expressed in your previous design?
 
 If you want to look at differences for the specific time points you can a Wald test using the test argument:
 
@@ -291,7 +291,7 @@ mat[mat > thr] <- thr
 pheatmap(mat, breaks=seq(from=-thr, to=thr, length=101),cluster_col=FALSE)
 ```
 
->Q28. Look at foldchanges between 0 and 15 min in the heatmap. Which 4 genes have the highest difference in foldchange at this timepoint between mutants and wild type?
+>Q27. Look at foldchanges between 0 and 15 min in the heatmap. Which 4 genes have the highest difference in foldchange at this timepoint between mutants and wild type?
 
 
 ***
