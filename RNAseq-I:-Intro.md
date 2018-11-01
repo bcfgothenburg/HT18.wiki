@@ -20,6 +20,6 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
 ```
 
 ***
-### Next: [RNAseqII: Pre-processing](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-II:-Preprocessing)
+### Next: [RNAseq II: Pre-processing](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-II:-Preprocessing)
 
 ### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT18/wiki/Analysis-of-next-generation-sequencing-data)
