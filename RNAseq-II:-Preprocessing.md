@@ -134,12 +134,11 @@ Have a look at end of the count file. Here we have statistics about the alignmen
 >Q14. What are the dimensions of your matrix? 
 
 
-The next step is to analyze the data in DEseq2. For this analysis we will be using two other datasets, so we can explore paired data and time series analysis. If you have time at the end of the practical, you can follow [this copy/paste](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-III:-Differential-expression-analysis) instructions or [this more open](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-III-:Install-and-load-packages) instructions to perform the DE analysis of this _Leishmania_ dataset.
-
+The next step is to analyze the data in DEseq2. For this analysis we will be using two other datasets, so we can explore paired data and time series analysis.
 
 
 ***
-### Previous: [RNAseqI: Introduction](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-I:-Intro)
+### Previous: [RNAseq I: Introduction](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-I:-Intro)
 
-### Next: [RNAseqIII: Differential expression analysis](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-III:-Differential-expression-analysis)
+### Next: [RNAseq III: Differential expression analysis](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-III:-Differential-expression-analysis)
 
