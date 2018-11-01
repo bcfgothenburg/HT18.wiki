@@ -138,7 +138,8 @@ The next step is to analyze the data in DEseq2. For this analysis we will be usi
 
 
 ***
+### Next: [RNAseq III: Differential expression analysis](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-III:-Differential-expression-analysis)
+
 ### Previous: [RNAseq I: Introduction](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-I:-Intro)
 
-### Next: [RNAseq III: Differential expression analysis](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-III:-Differential-expression-analysis)
 
