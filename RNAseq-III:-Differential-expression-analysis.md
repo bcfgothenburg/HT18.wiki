@@ -295,7 +295,10 @@ pheatmap(mat, breaks=seq(from=-thr, to=thr, length=101),cluster_col=FALSE)
 >Q27. Look at foldchanges between 0 and 15 min in the heatmap. Which 4 genes have the highest difference in foldchange at this timepoint between mutants and wild type?
 
 
+*NOTE: If want to perform a simple design (control vs disease, for instance), you can use the _Leishmania_ dataset and follow [this copy/paste](https://github.com/bcfgothenburg/VT18/wiki/RNAseq-III:-Differential-expression-analysis) instructions or [these more open](https://github.com/bcfgothenburg/HT18/wiki/R-RNAseq-III-:Install-and-load-packages) instructions. THIS IS OPTIONAL*
+
+
 ***
-### Previous: [RNAseqII: Preprocessing](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-II%3A-Preprocessing)
+### Previous: [RNAseq II: Preprocessing](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-II%3A-Preprocessing)
 
 ### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT18/wiki/Analysis-of-next-generation-sequencing-data)
