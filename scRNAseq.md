@@ -4,6 +4,6 @@
 Exercises for the scRNA-seq analysis:
 
   * [Smart-seq2 example](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-I:-Intro) 
-  * [10X example](https://github.com/bcfgothenburg/HT18/wiki/10x-I:-Intro) 
-  * [Loupe Cell Browser](https://github.com/bcfgothenburg/HT18/wiki/Cloupe-I:-Intro) 
+  * [10X example](https://github.com/bcfgothenburg/HT18/wiki/10x-analysis-using-Seurat) 
+  * [Loupe Cell Browser](https://github.com/bcfgothenburg/HT18/wiki/Cloupe) 
  
