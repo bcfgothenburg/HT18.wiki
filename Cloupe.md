@@ -35,7 +35,9 @@ There are two different clustering algorithms that you can choose when running t
 
 >Q. Give an example of a case were you would want to use K-mean clustering over the graph-based. 
 
->Q. Which is the most significant gene for cluster 1, globally when using the graph-Based clustering? 
+Using the ``Significant Genes`` button:
+
+>Q. Which is the most significant gene for cluster 1, globally when using the graph-Based clustering? Hint: display the results as ``Gene Table``
 
 >Q. How many significant genes are there in this analysis when using a threshold of 0.05? Hint: You can export the all genes as a ``csv`` file. 
 
