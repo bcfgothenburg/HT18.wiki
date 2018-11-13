@@ -18,19 +18,16 @@ Install the required packages `dplyr` and `seurat`. If you already have them ins
 library(Seurat)
 library(dplyr)
 ```
-Set working path to directory containing the `filtered_gene_bc_matrices` folder.
-```r
-# change the path to the full path to your filtered_gene_bc_matrices folder
 
-setwd("filtered_gene_bc_matrices/")
 
-```
-Read in the 10X data by putting the path to the `mm10` folder within `filtered_gene_bc_matrices`
+Set your working directory to the `filtered_gene_bc_matrices` folder by clicking: ``Session -> Set Working Directory -> Choose directory`` 
+
+Read in the 10X data:
 
 ```r
-brain.data <- Read10X(data.dir = "filtered_gene_bc_matrices/mm10/")
+brain.data <- Read10X(data.dir = "mm10/")
 ```
-Have a look at the dimensions of the `rawdata` from the `brain.data object`.  
+Have a look at the dimensions of the `rawdata` from the `brain.data` object.  
 
 ```r
 brain.data@Dim
@@ -38,7 +35,7 @@ brain.data@Dim
 
 > Q. How many genes and cells do you have in your filtered gene matrix? 
 
-Next step is to create the `seurat object`. We are doing a first filtering step here were we only keep cells that have atlest 200 detected genes. For gene filtering we are keeping the genes that are found in atleast 3 cells. 
+Next step is to create the `seurat object`. We are doing a first filtering step here where we only keep cells that have at least 200 detected genes. For gene filtering we are keeping the genes that are found in at least 3 cells. 
 
 ```r
 brainobject <- CreateSeuratObject(raw.data = brain.data, min.cells = 3, min.genes = 200, 
@@ -53,19 +50,19 @@ brainobject
 
 ## Filtering
 
-Create the `violin plots` that displays the amount of genes per cell and the umi-counts per cell. 
+Create the `violin plots` that display the amount of genes per cell and the umi-counts per cell. 
 
 ```r
 VlnPlot(object = brainobject, features.plot = c("nGene", "nUMI"), nCol = 2)
 ```
 > Q. How many genes are approximately detected on average in all the cells? 
 
-Next step is to do a harsher filtering removing the cells that have a gene count of > 2 500 or < 200.  
+The ext step is to do a harsher filtering removing the cells that have a gene count of > 2 500 or < 200.  
 
 ```r
 brainobject <- FilterCells(object = brainobject, subset.names = "nGene", low.thresholds = 200, high.thresholds = 2500)
 ```
-Lets have a look at the dimensions of the newly filtered dataset. 
+Let's have a look at the dimensions of the newly filtered dataset. 
 
 ```r
 dim(brainobject@data)
@@ -81,7 +78,7 @@ row.names(raw.filt)<-row.names(brainobject@data)
 ```
 ## Normalization
 
-Seurat uses a global scaling normalization method called `LogNormalize` that normalizes the gene expression measurements for each cell by the total amount of counts in the cell, multiply this by a scaling factor (10 000) and log transforms the results. This is similair to `cpm`. 
+``Seurat`` uses a global scaling normalization method called `LogNormalize` that normalizes the gene expression measurements for each cell by the total amount of counts in the cell, then multiplies this by a scaling factor (10 000) and log transforms the results. This is similar to `cpm`. 
 
 ```r
 brainobject<-NormalizeData(object = brainobject, normalization.method = "LogNormalize", scale.factor = 10000)
@@ -124,7 +121,7 @@ length(x = brainobject@var.genes)
 
 ## Scaling
 
-`Data scaling` is for removing sources of variation that are not of interest to you, this variation might be due to technical noice, batch effects etc. You can use multiple models to regress out the different variations, in the example below we are using the UMI counts to scale out depth dependend effects that were not removed in the first normalization. 
+`Data scaling` is for removing sources of variation that are not of interest to you, this variation might be due to technical noise, batch effects, etc. You can use multiple models to regress out the different variations, in the example below we are using the UMI counts to scale out depth-dependent effects that were not removed in the first normalization. 
 
 ```r
 brainobject <- ScaleData(object = brainobject, vars.to.regress ="nUMI",display.progress = FALSE)
@@ -139,18 +136,19 @@ By default the most variable genes are used to calculate the PCs, those are the 
 ```r
 brainobject <- RunPCA(object = brainobject, pc.genes = brainobject@var.genes, do.print = FALSE)
 ```
-Next step is to visualize the `PCA`. Here we are using the first 2 dimensions to plot the common `PCA`. 
+The next step is to visualize the `PCA`. Here we are using the first 2 dimensions to plot the common `PCA`. 
 
 ```r
 PCAPlot(object = brainobject, dim.1 = 1, dim.2 = 2)
 ```
-You can display the genes that pulls the highest variation in the different PCs. You can almost group these genes as biomarkers. You can get a quick overview of these by visualize them in a `heatmap`. 
+You can display the genes that pulls the highest variation in the different PCs. You can see these genes as markers. You can get a quick overview of these by visualize them in a `heatmap`. 
 
 ```r
 PCHeatmap(object = brainobject, pc.use = 1, cells.use = 500, do.balanced = TRUE, label.columns = FALSE)
 ```
-All sources of variation are not captured in PC1 or PC2, there might also be interesting variation in the remaning PCs. 
-Next step is to display the 10 most varianble genes from the first 12 PCS. 
+All sources of variation are not captured in PC1 or PC2, there might also be interesting variation in the remaining PCs.
+ 
+So let's display the 10 most variable genes from the first 12 PCS. 
 
 ```r
 PCHeatmap(object = brainobject, pc.use = 1:12, cells.use = 500, do.balanced = TRUE, label.columns = FALSE, use.full = FALSE, num.genes = 10)
@@ -166,8 +164,9 @@ Change in the code so you print most variable genes from PC 10.
 
 > Q. Which are the 10 most variable genes from the PC10 (both directions)? 
 
-Seurat clusters the cells based on the PC score therefore you need to know how many PCs to use for the `tSNE` clustering. 
-You need to ask yourself how many PCs you need to capture the overall variation through the dataset. You can descide how many PCs to choose by looking at their standard deviation. You can estimate this by using the `bowelplot`, choosing the PCs you have before you detect a elbow in the graph. 
+``Seurat`` clusters the cells based on the PC score therefore you need to know how many PCs to use for the `tSNE` clustering.
+ 
+You need to ask yourself how many PCs you need to capture the overall variation through the dataset. You can decide how many PCs to choose by looking at their standard deviation. You can estimate this by using the `bowelplot`, choosing the PCs you have before you detect a elbow in the graph. 
 
 ```r
 PCElbowPlot(object = brainobject) 
@@ -176,12 +175,12 @@ PCElbowPlot(object = brainobject)
 
 ## Finding the clusters  
 
-Next step is to sort the cells into clusters. Here we choose the first 15 PCs to do the calculation. The resolution is a parameter that determines the granularity of the clusters. If you increase the resolution you will detect more clusters. 
+Now we will sort the cells into clusters. Here we choose the first 15 PCs to do the calculation. The resolution is a parameter that determines the granularity of the clusters. If you increase the resolution you will detect more clusters. 
 
 ```r
 brainobject <- FindClusters(object = brainobject, reduction.type = "pca", dims.use = 1:15, resolution = 0.6, print.output = 0, save.SNN = TRUE)
 ```
-Your clusters are saved in the `brainobject` where every cell is sorted into a cluster. By using the level function in R you can display the different groups from `identity` in the `brainobject`.  
+Your clusters are saved in the `brainobject` where every cell is sorted into a cluster. By using the ``levels`` function in R you can display the different groups from `identity` in the `brainobject`.  
 
 ```r
 levels(brainobject@ident)
@@ -190,7 +189,7 @@ levels(brainobject@ident)
 
 ## tSNE
 
-A `tSNE` is similair to the `PCA` and is used for dimensionality reduction and visualization. But unlike the `PCA` the `tSNE` search for patterns in a non-linear style. 
+A `tSNE` is similar to the `PCA` and is used for dimensionality reduction and visualization. But unlike the `PCA` the `tSNE` searches for patterns in a non-linear style. 
 
 Next up is to plot the clusters that were detected in the `FindClusters` step into a `tSNE`. Lets display the `tSNE` plot for the first 15 PCs.
 
@@ -201,7 +200,7 @@ TSNEPlot(object = brainobject, do.label = T) # Add the labels to each clusters
 
 ## Cell Markers through the clusters 
 
-You can use the clusters to detect specfic cluster markers. These markers can be used as potential cell markers. There are two ways of extracting the markers, you can compare one cluster to the rest.
+You can use the clusters to detect specific cluster markers. These markers can be used as potential cell markers. There are two ways of extracting the markers, you can _compare one cluster to the rest_.
 
 ```r
 # Find markers of cluster 9 compared to the rest of the clusters 
@@ -211,32 +210,32 @@ cluster9.markers <- FindMarkers(object = brainobject, ident.1 = 9, min.pct = 0.2
 # Print top 5 cluster 9 markers 
 print(x = head(x = cluster9.markers, n = 5)) 
 ```
-Or you can compare one cluster to another. Below we look at the differences between cluster 2 and 3.
+Or you can _compare one cluster to another_. Below we look at the differences between cluster 2 and 3.
 
 ```r
 cluster2vscluster3.markers = FindMarkers(object = brainobject, ident.1 = 2, ident.2 = 3, min.pct = 0.25)
 print(x = head(x = cluster2vscluster3.markers, n = 5)) 
 ```
-You can summarize your findings by printing all cluster markers compared to the remaning cells. Display the top 3 most significant markers for all the clusters (with a positive foldchange). Note: This code takes some time to run. 
+You can summarize your findings by printing all cluster markers compared to the remaining cells. Display the top 3 most significant markers for all the clusters (with a positive foldchange). Note: This code takes some time to run, so be patient!
 
 ```r
 brainobject.markers <- FindAllMarkers(object = brainobject, only.pos = TRUE, min.pct = 0.25, thresh.use = 0.25)
 as.data.frame(brainobject.markers %>% group_by(cluster) %>% top_n(2, avg_logFC)) 
 ``` 
 
-> Q. Olig1 is a marker for which cluster? What is the P-value? 
+> Q. ``Olig1`` is a marker for which cluster? What is its P-value? 
 
-Olig1 is a known marker for oligodendrocytes. Displaying the counts in a `vioploin plot` gives a quick overview of the amount of counts (normalized) in all the different clusters. 
+``Olig1`` is a known marker for oligodendrocytes. Displaying the counts in a `vioploin plot` gives a quick overview of the amount of counts (normalized) in all the different clusters. 
 
 ```r
 VlnPlot(object = brainobject, features.plot = "Olig1")
 ```
-When you have your cell markers you can colour your `tSNE` by the expression of these markers. Here we plot a couple of the highest variable genes detected throughout the clusters. Higher expression means a darker colour.  
+When you have your cell markers you can color your `tSNE` by the expression of these markers. Here we plot a couple of the highest variable genes detected throughout the clusters. Higher expression means a darker color.  
 
 ```r
 FeaturePlot(object = brainobject, features.plot = c("Pcp4", "Lhx6", "Htr3a", "Islr2", "Dok5", "Opcml", "Fabp7", "Olig1","Reln"), cols.use = c("grey", "red"), reduction.use = "tsne")
 ```
-> Q. Which cluster is  Lhx6 a marker for? 
+> Q. Which cluster is has ``Lhx6`` as a marker? 
 
 Finally we can visualize the top 5 markers (based on highest logfoldchange, significant) for each cluster. The values are filtered and normalized from the `brain object`. 
 
@@ -245,7 +244,7 @@ top5 <- brainobject.markers %>% group_by(cluster) %>% top_n(5, avg_logFC)
 DoHeatmap(object = brainobject, genes.use = top5$gene, slim.col.label = TRUE, col.low = "blue",col.mid = "grey",col.high = "red",remove.key = TRUE)
 ```
 
-> Q. What does the red color in the heatmap mean? Low expression or high expression? 
+> Q. What does the red color in the heatmap mean: Low expression or high expression? 
 
 
 
