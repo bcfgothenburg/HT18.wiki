@@ -27,8 +27,8 @@
   * [Remove duplicates](https://support.office.com/en-us/article/filter-for-unique-values-or-remove-duplicate-values-ccf664b0-81d6-449b-bbe1-8daaec1e83c2)
   * [Pivot Table](https://support.office.com/en-us/article/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576)
 
-
-
+***
+_Created by Luciano Fernández_
 
   
 
