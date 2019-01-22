@@ -83,3 +83,5 @@ The removal of batch effects is another importan step. This can be done by apply
 
 ### Previous: [Smart-seq2 VII: Gene level expression metrics](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VII:-Gene-level-expression-metrics)
 
+***
+_Created by Marcela Dávila_
