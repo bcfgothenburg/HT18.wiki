@@ -153,3 +153,5 @@ _NOTE:The classifier may not be accurate for data that are substantially differe
 ### Next: [Smart-seq2-VI: Outliers detection](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VI:-Outliers-detection)
 
 ### Previous: [Smart-seq2 IV: Data pre-processing](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-IV:-Data-pre-processing)
+***
+_Created by Marcela Dávila_
