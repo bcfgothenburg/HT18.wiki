@@ -254,3 +254,5 @@ DoHeatmap(object = brainobject, genes.use = top5$gene, slim.col.label = TRUE, co
 
 ***
 ### Home: [Single-cell tumor biology and tumor heterogeneity (SB00027)](https://github.com/bcfgothenburg/HT18/wiki/scRNAseq)
+***
+_Created by Sanna Abrahamsson_
