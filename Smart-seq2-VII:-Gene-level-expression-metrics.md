@@ -67,3 +67,5 @@ summary(to.keep)
 
 ### Previous: [Smart-seq2 VI: Outliers detection](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VI:-Outliers-detection)
 
+***
+_Created by Marcela Dávila_
