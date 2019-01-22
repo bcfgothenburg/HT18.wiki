@@ -302,3 +302,5 @@ pheatmap(mat, breaks=seq(from=-thr, to=thr, length=101),cluster_col=FALSE)
 ### Previous: [RNAseq II: Preprocessing](https://github.com/bcfgothenburg/HT18/wiki/RNAseq-II%3A-Preprocessing)
 
 ### Home: [Analysis of next generation sequencing data (SC00024)](https://github.com/bcfgothenburg/HT18/wiki/Analysis-of-next-generation-sequencing-data)
+***
+_Created by Katarina Truvé_
