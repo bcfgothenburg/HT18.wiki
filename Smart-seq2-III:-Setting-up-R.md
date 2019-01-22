@@ -70,3 +70,5 @@ dim(counts)
 ### Next: [Smart-seq2-IV: Data pre-processing](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-IV:-Data-pre-processing)
 
 ### Previous: [Smart-seq2-II: From QC to gene counts](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-II:-From-QC-to-gene-counts)
+***
+_Created by Marcela Dávila_
