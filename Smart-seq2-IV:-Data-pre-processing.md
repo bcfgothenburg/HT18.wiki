@@ -76,3 +76,5 @@ As you can see, the mitochondrial annotation ``MT`` is also under the ``spikeNam
 ### Next: [Smart-seq2-V: QC metrics](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-V:-QC-metrics)
 
 ### Previous: [Smart-seq2-III: Setting up R](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-III:-Setting-up-R)
+***
+_Created by Marcela Dávila_
