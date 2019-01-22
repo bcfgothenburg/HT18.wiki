@@ -179,5 +179,6 @@ NOTE: This practical was based on the content of the following great resources:
 ### Previous: [Smart-seq2 VIII: Normalization](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VIII:-Normalization)
 
 ### Home: [Single-cell tumor biology and tumor heterogeneity (SB00027)](https://github.com/bcfgothenburg/HT18/wiki/scRNAseq)
-
+***
+_Created by Marcela Dávila_
 
