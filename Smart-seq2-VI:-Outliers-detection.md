@@ -80,3 +80,5 @@ data.frame(ByLibSize=sum(libsize.drop), ByFeature=sum(feature.drop), BySpike=sum
 ### Next: [Smart-seq2-VII: Gene level expression metrics](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-VII:-Gene-level-expression-metrics)
 
 ### Previous: [Smart-seq2 V: QC metrics](https://github.com/bcfgothenburg/HT18/wiki/Smart-seq2-V:-QC-metrics)
+***
+_Created by Marcela Dávila_
