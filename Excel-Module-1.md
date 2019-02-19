@@ -51,3 +51,5 @@ The data used in this exercise are from the Framingham Heart Study (https://www.
 |1399|01/15/1948|06/23/1966|1|170|100|1|chd|
 |1400|04/29/1948|12/15/1958|1|155|90|1|chd|
 |1401|09/02/1948|03/15/1967|1|195|95|0|alive|
+
+Created by Luciano Fernandez 2019
