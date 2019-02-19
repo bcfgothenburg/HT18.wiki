@@ -11,4 +11,4 @@
 
 ### Home: [R programming applied to genomic data](https://github.com/bcfgothenburg/HT18/wiki/R-programming-applied-to-genomic-data)
 
-Developed by Marcela Davila Lopez (revised by Malin Östensson and Sanna Abrahamsson)
+*Developed by Marcela Davila Lopez (revised by Malin Östensson and Sanna Abrahamsson)*
