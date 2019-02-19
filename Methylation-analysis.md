@@ -7,3 +7,4 @@
   * [ChAMP pipeline](https://github.com/bcfgothenburg/HT18/wiki/R-Methy-VII:-ChAMP)
   * [ChAMP Part II](https://github.com/bcfgothenburg/HT18/wiki/R-Methy-VIII:-ChAMP2) 
 
+*Developed by Malin Östensson, 2018*
