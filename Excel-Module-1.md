@@ -52,4 +52,4 @@ The data used in this exercise are from the Framingham Heart Study (https://www.
 |1400|04/29/1948|12/15/1958|1|155|90|1|chd|
 |1401|09/02/1948|03/15/1967|1|195|95|0|alive|
 
-Created by Luciano Fernandez 2018
+Developed by Luciano Fernandez 2018
